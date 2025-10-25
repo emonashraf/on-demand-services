@@ -1,0 +1,75 @@
+<!-- meta tags and other links -->
+<!-- Header -->
+@@include('../layout/_template-top.html')
+<main>
+    <div class="dashboard">
+        @@include('../layout/_user-sidebar-menu.html')
+        <div class="dashboard__inner">
+            @@include('../layout/_header-2.html', {
+            "headerTitle": "Provider Two-Factor Authentication"
+            })
+            <!--========================== 2FA Settings Start ==========================-->
+            <div class="two-factor">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="two-fa-setting ">
+                            <p>Two factor authentication provides extra protection for your account by
+                                requiring a special code.</p>
+                            <p><strong>Note:</strong> You are only activating two factor authentication for
+                                the main password</p>
+                            <p>Have a smart phone? Use Google Authenticator</p>
+                            <div class="download-app">
+                                <a href="#">
+                                    <img src="assets/images/2fa/google-play.png" alt="Google Play">
+                                </a>
+                                <a href="#">
+                                    <img src="assets/images/2fa/app-store.png" alt="Google Play">
+                                </a>
+                            </div>
+                            <p class="fw-semibold text--base-two"><em>Android, Google Play and the
+                                        Google Play logo are trademarks of Google Inc Apple and the Apple
+                                        logo are trademarks of Apple registered in the US and zaher coumes
+                                        App Store is a service mark of Apple Inc.</em></p>
+                            <p>To enable two factor authentication, scan the QR code on the right using
+                                Google Authenticator. When you have successfully scanned the QR code, enter
+                                the token from Google Authenticator into the "verify token" field. We make
+                                sure you can generate tokens correctly before enabling two factor auth.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="two-factor__form">
+                            <div class="alert alert--base-two">
+                                <span class="alert__content w-100 ps-0"><small><strong>Use the QR code or setup
+                                            key on your Google Authenticator app to add your
+                                            account.</strong></small></span>
+                            </div>
+                            <div class="qr-code-img">
+                                <img src="assets/images/2fa/qr-code.jpg" alt="QR code">
+                            </div>
+                            <div class="account-setup-key">
+                                <div class="form-group mb-4">
+                                    <label class="form-label">Setup Key</label>
+                                    <div class="input-group referral-link overflow-hidden">
+                                        <input type="text" class="form-control" id="accountSetupKey"
+                                            value="HGTYERUBCG763" readonly>
+                                        <button class="btn btn--base px-3 account-setup-key__copy"><i
+                                                class="ti ti-copy"></i></button>
+                                    </div>
+                                </div>
+                                <form>
+                                    <label class="form-label" for="authenticatorOtp">Google Authenticator OTP
+                                        <span class="text--danger">*</span></label>
+                                    <input type="number" id="authenticatorOtp" class="form-control mb-3" required>
+                                    <button class="btn btn--base w-100">Submit</button>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!--========================== 2FA Settings End ==========================-->
+        </div>
+    </div>
+</main>
+@@include('../layout/_template-bottom.html')

@@ -1,0 +1,65 @@
+/* ======================  Category Start  ======================*/
+.category {
+    position: relative;
+    z-index: 1;
+
+    &__item {
+        position: relative;
+        padding: 30px;
+        text-align: center;
+        transition: 0.3s ease;
+        height: 100%;
+        width: 100%;
+
+        &::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background-color: hsl(var(--base-two)/ 0.03);
+            mask-image: var(--mask-img-3);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+            z-index: -1;
+            transition: 0.3s;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: hsl(var(--white));
+            mask-image: var(--mask-img-3);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+            z-index: -1;
+        }
+
+        &:hover {
+            &::before {
+                background-color: hsl(var(--base));
+            }
+
+            .category__title {
+                color: hsl(var(--base-two)) !important;
+            }
+
+        }
+    }
+
+    &__thumb {
+        max-width: rem(56px);
+        margin-inline: auto;
+    }
+
+    &__title {
+        margin-top: rem(12px);
+        color: hsl(var(--base-two-d-100)/ 0.7);
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+}
+
+/* ======================  Category End  ======================*/

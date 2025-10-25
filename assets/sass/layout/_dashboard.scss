@@ -1,0 +1,273 @@
+/* ======================  Home Section Start  ======================*/
+.dashboard {
+  display: flex;
+  padding: rem(20px);
+
+  @include md-screen {
+    display: block;
+  }
+
+  .badge {
+    border: 1.5px solid hsl(var(--base-two)/ 0.08);
+  }
+
+  .input-group-text {
+    background-color: unset;
+  }
+
+  .common-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+  }
+
+  .common-search {
+    margin-left: auto;
+    max-width: rem(300px);
+
+    .input-group {
+      background-color: hsl(var(--white));
+    }
+  }
+}
+
+.dashboard__inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: rem(24px);
+}
+
+.dashboard__home {
+  &__card {
+    position: relative;
+    z-index: 1;
+    background-color: hsl(var(--white));
+    padding: rem(24px);
+    border-radius: rem(10px);
+    border: rem(1px) solid hsl(var(--white) / 0.02);
+    overflow: hidden;
+    display: block;
+    transition: 0.3s;
+
+    .card__desc {
+      display: flex;
+      align-items: center;
+      gap: rem(12px);
+      margin-bottom: rem(18px);
+    }
+
+    &:hover {
+      background-color: hsl(var(--black) / 0.04);
+      border: rem(1px) solid hsl(var(--white) / 0.04);
+    }
+
+    .card__sp {
+      position: absolute;
+      right: rem(-50px);
+      bottom: rem(-30px);
+      z-index: -1;
+      user-select: none;
+      pointer-events: none;
+      max-width: rem(150px);
+
+      img {
+        width: 100%;
+      }
+    }
+
+    p {
+      text-transform: capitalize;
+      color: hsl(var(--heading-color));
+    }
+  }
+
+  &__analytics {
+    background-color: hsl(var(--white));
+    border: rem(1px) solid hsl(var(--white) / 0.02);
+    border-radius: rem(10px);
+    padding: rem(24px);
+
+    &__header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: rem(30px);
+    }
+  }
+
+  &__sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: rem(24px);
+
+    .dashboard__home__card {
+      display: flex;
+      flex-direction: column;
+      gap: rem(12px);
+
+      h4 {
+        margin: 0;
+      }
+    }
+
+    .profit-progress-wrap {
+      background-color: hsl(var(--white));
+      padding: rem(30px) rem(20px);
+      border-radius: rem(10px);
+    }
+
+    .profit-progress {
+      margin-bottom: rem(24px);
+
+      &:last-child {
+        .progress-bar {
+          background-color: hsl(var(--danger) / 0.7);
+        }
+      }
+    }
+
+    .percentage_wrap {
+      display: flex;
+      gap: rem(14px);
+      justify-content: space-between;
+      margin-bottom: rem(12px);
+    }
+
+    .progress {
+      --bs-progress-height: 10px;
+      border-radius: 5px;
+      background-color: hsl(var(--black) / 0.08);
+      border-radius: rem(48px);
+      overflow: unset;
+
+      .progress-bar {
+        transition: width 2s ease-in-out;
+        width: 25%;
+        background: var(--gradient);
+        background-color: hsl(var(--base));
+        border-radius: inherit;
+      }
+    }
+  }
+
+  &__table {
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid hsl(var(--black) / 0.06) !important;
+
+    table {
+      width: 100%;
+    }
+
+    .dashboard__home__card {
+      border-radius: 0;
+
+      .card__desc {
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+      }
+    }
+
+    tr {
+      border-bottom: 1px solid hsl(var(--white) / 0.08);
+
+      &:last-child {
+        border: none;
+      }
+
+      td {
+        border-right: 1px solid hsl(var(--white) / 0.08);
+
+        &:last-child {
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+/* ======================  Home Section End  ======================*/
+.dashboard-widgets {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: rem(10px);
+  background-color: hsl(var(--section-bg-two));
+  border: 1.5px solid hsl(var(--base-two)/ 0.08);
+  border-radius: 12px;
+  padding: rem(26px) rem(20px);
+  transition: 0.3s;
+
+  &__title {
+    color: hsl(var(--body-color));
+    margin-bottom: rem(16px);
+    font-size: rem(18px);
+    font-weight: 500;
+
+    @include xl-screen {
+      font-size: rem(16px);
+    }
+
+  }
+
+  &__icon {
+
+    i,
+    img {
+      display: grid;
+      place-items: center;
+      font-size: rem(34px);
+      width: rem(60px);
+      height: rem(60px);
+      border-radius: 50%;
+      background-color: hsl(var(--base));
+      border: 1.5px solid hsl(var(--base-two)/ 0.08);
+      color: hsl(var(--base-two));
+
+      @include xl-screen {
+        width: rem(50px);
+        height: rem(50px);
+        font-size: rem(28px);
+
+      }
+    }
+  }
+
+  &:hover {
+    border: 1px solid hsl(var(--base-two));
+  }
+}
+
+/* ======================  Dashboard Graph Start  ======================*/
+.dashboard-graph {
+  background-color: hsl(var(--black)/0.02);
+  border: 1.5px solid hsl(var(--base-two)/ 0.08);
+  border-radius: 12px;
+  padding: rem(20px);
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed hsl(var(--border-color));
+    padding-bottom: rem(22px);
+
+  }
+}
+
+.apexcharts-svg {
+  font-style: normal;
+}
+
+/* ======================  Dashboard Graph End  ======================*/
+
+/* ======================  Common Topbar Start  ======================*/
+.common-topbar {
+  margin-bottom: rem(16px);
+}
+
+/* ======================  Common Topbar End  ======================*/

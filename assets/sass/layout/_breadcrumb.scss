@@ -1,0 +1,61 @@
+/* ====================== Breadcrumb Css Start ==================== */
+.breadcrumb {
+  position: relative;
+  padding-top: 200px;
+  background-color: hsl(var(--base-two));
+  margin-bottom: 0;
+
+  .bg-img {
+    position: absolute;
+    top: 120px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    background-position: top center;
+  }
+
+  &__wrapper {
+    text-align: center;
+  }
+
+  &__title {
+    margin-bottom: 10px;
+    color: hsl(var(--white));
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  &__item {
+    color: hsl(var(--black));
+    font-weight: 400;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+
+    &-separator {
+      color: hsl(var(--white));
+      font-size: rem(22px);
+    }
+
+    &-text {
+      color: hsl(var(--base));
+    }
+  }
+
+  &__link {
+    color: hsl(var(--white));
+    font-weight: 500;
+
+    &:hover {
+      color: hsl(var(--base));
+    }
+  }
+}
+
+/* ====================== Breadcrumb Css End ==================== */

@@ -1,0 +1,87 @@
+@@include('../layout/_template-top.html')
+@@include('../layout/_header.html')
+<main>
+    @@include('../layout/_breadcrumb.html', {
+    "breadcrumbText": "Contact"
+    })
+
+    <!--==========================  Contact Section Start  ==========================-->
+    <section class="contactn py-120">
+        <div class="container">
+            <div class="row gy-4 justify-content-between ">
+                <div class="col-lg-5 col-xl-4">
+                    <div class="d-grid row-gap-4">
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="ti ti-phone-call"></i>
+                            </div>
+                            <div class="contact__info">
+                                <p>Office: <a href="tel:+0123456789">(+0) 123 456 789</a></p>
+                            </div>
+                        </div>
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="ti ti-mail"></i>
+                            </div>
+                            <div class="contact__info">
+                                <p><a href="mailto:office123@gmail.com">office123@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="ti ti-map-pin"></i>
+                            </div>
+                            <div class="contact__info">
+                                <p>123 Main Street, 3rd-Block Melbourne, Australia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 col-xl-8">
+                    <div class="contact__form">
+                        <h2 class="contact__title">Contact Information</h2>
+                        <form id="contact-form" action="sendmail.php" method="post"
+                            class="contact-info__form row row-gap-4">
+                            <div class="col-md-6">
+                                <input type="text" name="name" class="form-control" placeholder="Your Name*"
+                                    required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" name="email" class="form-control" placeholder="Your Email*"
+                                    required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="number" class="form-control" placeholder="Your Phone*"
+                                    required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="subject" class="form-control" placeholder="Your Question*"
+                                    required>
+                            </div>
+                            <div class="col-md-12">
+                                <textarea name="message" class="form-control" placeholder="Message..." required
+                                    rows="6"></textarea>
+                            </div>
+                            <div class="col-md-12  text-center">
+                                <button type="submit" class="btn btn--base w-100">
+                                    Send Message<i class="ti ti-arrow-up-right"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==========================  Contact Section End  ==========================-->
+    <div class="contact__map pb-120">
+        <div class="container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2822.7806761080233!2d-93.29138368446431!3d44.96844997909819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52b32b6ee2c87c91%3A0xc20dff2748d2bd92!2sWalker+Art+Center!5e0!3m2!1sen!2sus!4v1514524647889"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</main>
+  @@include('../layout/_footer.html')
+@@include('../layout/_template-bottom.html')

@@ -1,0 +1,53 @@
+/* =========================================== Blog Details Css Start ==============================*/
+.blog-details {
+  border-radius: 8px;
+  overflow: hidden;
+  height: 100%;
+
+  &__thumb {
+    max-height: 100%;
+    mask-image: var(--mask-img-7);
+    mask-size: 100% 100%;
+    mask-repeat: no-repeat;
+    mask-position: center;
+  }
+
+  &__content {
+    margin-top: rem(30px);
+  }
+
+  h3 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+
+  p {
+    margin-bottom: 20px;
+  }
+
+  .social-list {
+    &__link {
+      border: 1px solid hsl(var(--black) / 0.1);
+      color: hsl(var(--body-color));
+
+      &:hover {
+        border-color: hsl(var(--base));
+        color: hsl(var(--white));
+      }
+    }
+  }
+}
+
+blockquote {
+  background-color: hsl(var(--base) / 0.1);
+  padding: 30px 20px;
+  border-radius: 12px;
+  border-left: 3px solid hsl(var(--base));
+  margin-bottom: 20px;
+
+  @include sm-screen {
+    padding: 25px 15px;
+  }
+}
+
+/* ========================================== Blog Details Css End ======================================*/

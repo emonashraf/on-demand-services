@@ -1,0 +1,137 @@
+/* ======================  Process Start  ======================*/
+.process {
+    position: relative;
+    z-index: 1;
+.pattern {
+    opacity: 0.03;
+}
+    &__inner {
+        display: flex;
+        justify-content: space-around;
+        gap: 190px;
+
+        @include xl-screen {
+            gap: 100px;
+        }
+
+        @include md-screen {
+            gap: 24px;
+            justify-content: center;
+        }
+
+        @include sm-screen {
+            flex-wrap: wrap;
+        }
+    }
+
+    &__item {
+        position: relative;
+        padding: rem(28px) rem(20px);
+        text-align: center;
+        transition: 0.3s ease;
+        color: hsl(var(--white));
+        width: calc(100% / 3 - 127px);
+        min-width: rem(220px);
+
+        @include xl-screen {
+            width: calc(100% / 3 - 100px);
+        }
+
+        @include md-screen {
+            width: calc(100% / 3 - 24px);
+        }
+
+        @include msm-screen {
+            width: 100%;
+        }
+        &:nth-child(3n + 1),
+        &:nth-child(3n + 2) {
+            &::before {
+                content: '';
+                position: absolute;
+                left: calc(100% + 190px / 2);
+                top: 50%;
+
+                @include xl-screen {
+                    left: calc(100% + 100px / 2);
+                }
+
+                @include md-screen {
+                    display: none;
+                }
+
+                transform: translate(-50%, -50%);
+                background-color: hsl(var(--base-two));
+                mask-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGMAAABjCAYAAACPO76VAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAKaSURBVHgB7drNbhJRFMDxc4fyUbvBpbEmbN1hrG3jCp9AfALbTTFuxCcwPIF0Z9RE+gZ9A8edxibFJ4CFC3dlB6YMeC5CgljKvQNjm/j/bYbcoV309Jxz75kRAQAAAAAAAAAAAAAAAAAAAAAAAADg/5XbfVbKbB+8kn/ACBbK7lQ+DgbD5sbGjVonrHckIYFgIWPMpyAw1W63e6qZUpCEEAwHvV6vPv5YGA6HrezOQVUSQJlyZEuVXkpTS6FmzH7v85u2rAiZ4WgwGBzNLJVslqyyuZMZrop7+Uwm09JsyF9wt63Bqp1/fdeQJaQEbn40e6nb9+9qMIoX3M3rejm1uVVI33nwrf/9JNaOizLlIQiCxmX3tczsjUrXTuVDnF0XZcqT9oizOaXqL0ORRmBMzbXJU6Y8rW1u3dLLrst39T/dlrSqa/miTHnSrDgWT67la1SmkjxVXje5XK6z7Egjs105NUaKEt9xFEWH/ZP34fSi0cPMa70mcqLEQqMtcSqVCm1fscEYCq6cPc1rszc1wZXQPtKxf//19fWbmhkNtrYxaDVp6aUg8dm5lt3yhtOLawIvGw+fF/tRVJAYxueOo9kgTBAMT+dR9MKnnNhSpCf3Q93F1Rft4giGJ/PnGH2uSRC0H4yC0HP4GYLhQUchZXHoFaNyFASjMYhLECYIhg9jHi/4Rqjnhpc6Sm9KnF8vcKPPM7LZ7Nmcu+3xU79QlsBsylE6nS7Prk2dE+4tGwiLMuVIe8DTmaVQ1/Z9+8JlKFMO7CDVTl3t59/ZILWfX97WZcXIDAc6YS1pFtiPTb0+WeUbIdPoGQ40APYNEHtmeJRUIODAjj+SemkNnvKlqtPzbgAAAAAAAAAAAAAAAAAAAAAAAAC4nn4BgRHakd4TupIAAAAASUVORK5CYII=);
+                mask-size: 100% 100%;
+                mask-repeat: no-repeat;
+                mask-position: center;
+                width: rem(100px);
+                height: rem(100px);
+
+                @include xl-screen {
+                    width: rem(80px);
+                    height: rem(80px);
+                }
+
+                @include lg-screen {
+                    width: rem(70px);
+                    height: rem(70px);
+                }
+            }
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-color: hsl(var(--base-two));
+            mask-image: var(--mask-img-3);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+            transition: 0.3s;
+            z-index: -1;
+        }
+
+        &:hover {
+            color: hsl(var(--body-color));
+
+            &::after {
+                background-color: hsl(var(--base));
+            }
+
+            .process__number {
+                background-color: hsl(var(--white)/ 0.4);
+                color: hsl(var(--base-two)) !important;
+            }
+
+            .process__title {
+                color: hsl(var(--base-two)) !important;
+            }
+
+
+        }
+    }
+
+    &__number {
+        width: rem(56px);
+        height: rem(56px);
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        margin-inline: auto;
+        background-color: hsl(var(--white) / 0.15);
+        margin-bottom: rem(12px);
+        transition: 0.3s;
+        color: hsl(var(--white));
+    }
+
+    &__title {
+        color: hsl(var(--white));
+        margin-bottom: rem(12px);
+
+    }
+}
+
+/* ======================  Process End  ======================*/

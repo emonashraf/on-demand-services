@@ -1,0 +1,103 @@
+<!-- meta tags and other links -->
+<!-- Header -->
+@@include('../layout/_template-top.html')
+
+
+<main>
+   <div class="dashboard">
+      @@include('../layout/_pvdr-sidebar-menu.html')
+      <div class="dashboard__inner">
+         @@include('../layout/_header-2.html',{
+         "headerTitle": "Provider Work Details"
+         })
+         <div class="account">
+            <div class="container">
+               <div class="account__inner">
+                  <form class="account__form">
+                     <div class="row gx-3 gy-3 lg-gy-4">
+                        <div class="col-md-12">
+                           <label  class="form-label form--label required">Service City</label>
+                           <div class="form-group">
+                              <select class="form-control select2" name="City" data-placeholder="Select City" required>
+                                 <option value="">Select One</option>
+                                 <option value="london">London</option>
+                                 <option value="manchester">Manchester</option>
+                                 <option value="birmingham">Birmingham</option>
+                                 <option value="leeds">Leeds</option>
+                                 <option value="glasgow">Glasgow</option>
+                                 <option value="liverpool">Liverpool</option>
+                                 <option value="edinburgh">Edinburgh</option>
+                                 <option value="bristol">Bristol</option>
+                                 <option value="sheffield">Sheffield</option>
+                                 <option value="nottingham">Nottingham</option>
+                                 <option value="newcastle">Newcastle</option>
+                                 <option value="cardiff">Cardiff</option>
+                                 <option value="leicester">Leicester</option>
+                                 <option value="coventry">Coventry</option>
+                                 <option value="sunderland">Sunderland</option>
+                              </select>
+                           </div>
+                        </div>
+                        <div class="col-md-12">
+                           <label  class="form-label form--label required">Service Area</label>
+                           <div class="form-group">
+                              <select class="form-control select2" name="City" data-placeholder="Select Service Area"
+                                 required>
+                                  <option value="">Select One</option>
+                                 <option value="london">London</option>
+                                 <option value="manchester">Manchester</option>
+                                 <option value="birmingham">Birmingham</option>
+                                 <option value="leeds">Leeds</option>
+                                 <option value="glasgow">Glasgow</option>
+                                 <option value="liverpool">Liverpool</option>
+                                 <option value="edinburgh">Edinburgh</option>
+                                 <option value="bristol">Bristol</option>
+                                 <option value="sheffield">Sheffield</option>
+                                 <option value="nottingham">Nottingham</option>
+                                 <option value="newcastle">Newcastle</option>
+                                 <option value="cardiff">Cardiff</option>
+                                 <option value="leicester">Leicester</option>
+                                 <option value="coventry">Coventry</option>
+                                 <option value="sunderland">Sunderland</option>
+                              </select>
+                           </div>
+                        </div>
+                        <div class="col-md-12">
+                           <label  class="form-label form--label required">Service Category</label>
+                           <div class="form-group">
+                              <select class="form-control select2" name="City" data-placeholder="Select Type"
+                                 required>
+                                  <option value="">Select One</option>
+                                 <option value="london">London</option>
+                                 <option value="manchester">Manchester</option>
+                                 <option value="birmingham">Birmingham</option>
+                                 <option value="leeds">Leeds</option>
+                                 <option value="glasgow">Glasgow</option>
+                                 <option value="liverpool">Liverpool</option>
+                                 <option value="edinburgh">Edinburgh</option>
+                                 <option value="bristol">Bristol</option>
+                                 <option value="sheffield">Sheffield</option>
+                                 <option value="nottingham">Nottingham</option>
+                                 <option value="newcastle">Newcastle</option>
+                                 <option value="cardiff">Cardiff</option>
+                                 <option value="leicester">Leicester</option>
+                                 <option value="coventry">Coventry</option>
+                                 <option value="sunderland">Sunderland</option>
+                              </select>
+                           </div>
+                        </div>
+                        <div class="col-12">
+                           <button type="submit" class="btn btn--base w-100">
+                              <span class="btn__txt">Update</span>
+                              <span class="btn__icon"><i class="ti ti-arrow-right"></i></span>
+                           </button>
+                        </div>
+                     </div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</main>
+@@include('../layout/_template-bottom.html')

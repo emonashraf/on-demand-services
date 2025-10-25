@@ -1,0 +1,55 @@
+/* ======================  Login Section Start  ======================*/
+.account {
+  overflow: hidden;
+
+  &__thumb {
+    max-width: rem(500px);
+    @include lg-screen {
+      max-width: rem(300px);
+      margin-inline: auto;
+    }
+  }
+
+  &__inner {
+    margin: auto;
+    width: 100%;
+    max-width: rem(672px);
+    border: 1px solid hsl(var(--base-two)/ 0.08);
+    background-color: hsl(var(--base-two)/0.04);
+    padding: rem(30px);
+    padding-block: rem(44px);
+    border-radius: 12px;
+
+    @include md-screen {
+      padding: rem(24px);
+    }
+
+    @include sm-screen {
+      padding: rem(18px);
+    }
+
+    @include msm-screen {
+      padding: rem(16px);
+    }
+
+  }
+
+  &__title {
+    text-align: center;
+    margin-bottom: rem(32px);
+  }
+
+  &__already {
+    text-align: center;
+  }
+
+  .form-control {
+    background-color: hsl(var(--white));
+  }
+
+  .btn {
+    padding: rem(14px) rem(28px);
+  }
+}
+
+/* ======================  Login Section End  ======================*/

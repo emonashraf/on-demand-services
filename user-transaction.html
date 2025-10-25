@@ -1,0 +1,418 @@
+<!-- meta tags and other links -->
+<!-- Header -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>FixoraX</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Tabler Icon -->
+  <link rel="stylesheet" href="assets/tabler-icon/tabler-icons.css">
+  <!-- Flat Icon -->
+  <link rel="stylesheet" href="assets/flaticon/flaticon_on_deman_services.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Date Picker -->
+   <link rel="stylesheet" href="assets/css/datepicker.min.css">
+   <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- OverlayScrollbars -->
+  <link rel="stylesheet" href="assets/css/OverlayScrollbars.min.css">
+  <!-- Apex chart -->
+   <link rel="stylesheet" href="assets/css/apexcharts.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="FixoraX"></div>
+</div>
+<!--==================== Preloader End ====================-->
+
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <a class="scroll-top"><i class="ti ti-arrow-up transform-0"></i></a>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+<main>
+    <div class="dashboard">
+        <!--==========================   Sidebar-menu Start  ==========================-->
+<div class="dashboard-sidbar">
+    <div class="dashboard-sidbar__logo">
+        <a href="index.html"><img src="assets/images/logo/logo.png" alt="logo"></a>
+        <button class="close-sidebar"><i class="ti ti-x transform-0"></i></button>
+    </div>
+    <ul class="dashboard-sidbar__list">
+        <li>
+            <a href="user-dashboard.html" class="active">
+                <i class="flaticon-dashboard"></i>
+                <span> Dashboard</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-orders.html">
+                <i class="flaticon-purchase-order"></i>
+                <span>My Orders</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-payment-history.html">
+             <i class="flaticon-transaction-history"></i>
+                <span>Payment History</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-transaction.html">
+                <i class="flaticon-transfer"></i>
+                <span>Transactions</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-profile-setting.html">
+                <i class="flaticon-setting"></i>
+                <span>Profile Settings</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-change-password.html">
+                <i class="flaticon-padlock"></i>
+                <span>Change Password</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-2fa-security.html">
+                <i class="flaticon-headphones"></i>
+                <span>2FA Security</span>
+            </a>
+        </li>
+    </ul>
+</div>
+<!--==========================  Sidebar-menu End  ==========================-->
+        <div class="dashboard__inner">
+            <!--==========================   Header-2 Start  ==========================-->
+<div class="header-2">
+    <div class="header-2__left">
+        <div class="header-2__menu ">
+            <i class="ti ti-menu-2 transform-0"></i>
+        </div>
+        <h4 class="header-2__title">Transactions</h4>
+    </div>
+
+    <div class="header-2__widgets">
+        <div class="header-2__widgets-btn">
+            <a href="user-dashboard.html"><i class="flaticon-home"></i></a>
+        </div>
+
+        <div class="header-2__widgets-profile">
+            <div class="dropdown">
+                <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <span><img src="assets/images/user.jpg" alt="image"></span>
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="user-profile-setting.html">Profile Setting</a></li>
+                    <li><a class="dropdown-item" href="user-change-password.html">Change Password</a></li>
+                    <li><a class="dropdown-item" href="user-two-factor.html">2FA Security</a></li>
+                    <li><a class="dropdown-item" href="#">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!--==========================  Header-2 End  ==========================-->
+            <div class="row gy-4">
+                <div class="col-12">
+                    <div class="dashboard-table ">
+                        <div class="common-topbar">
+                            <form action="#" class="common-search ">
+                                <div class="input-group ">
+                                    <input type="text" placeholder="Search..." class="form-control">
+                                    <button class="input-group-text"> <i class="ti ti-search transform-0"></i></button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="dashboard-table__main">
+                            <table class="table table--responsive--md">
+                                <thead>
+                                    <tr>
+                                        <th>Trx</th>
+                                        <th>Transacted</th>
+                                        <th>Amount</th>
+                                        <th>Post Balance</th>
+                                        <th>Details</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Stripe Storefront</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">12:20PM</span>
+                                                <span class="d-block">Jul 1, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$83.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--success">Completed</span>
+                                        </td>
+                                        <td>Payment Via Stripe Storefront - USD</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">PayPal Gateway</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">09:15AM</span>
+                                                <span class="d-block">Jul 2, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$120.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--warning">Pending</span>
+                                        </td>
+                                        <td>Payment Via PayPal Gateway - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Bank Transfer</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">03:45PM</span>
+                                                <span class="d-block">Jul 2, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$200.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--success">Completed</span>
+                                        </td>
+                                        <td>Payment Via Bank Transfer - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Razorpay Checkout</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">11:10AM</span>
+                                                <span class="d-block">Jul 3, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$67.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--danger">Failed</span>
+                                        </td>
+                                        <td>Payment Via Razorpay Checkout - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Google Pay</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">08:00AM</span>
+                                                <span class="d-block">Jul 4, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$35.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--primary">Processing</span>
+                                        </td>
+                                        <td>Payment Via Google Pay - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Apple Pay</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">01:30PM</span>
+                                                <span class="d-block">Jul 5, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$99.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--success">Completed</span>
+                                        </td>
+                                        <td>Payment Via Apple Pay - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Mobile Banking</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">10:20AM</span>
+                                                <span class="d-block">Jul 6, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$58.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--warning">Pending</span>
+                                        </td>
+                                        <td>Payment Via Mobile Banking - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">MasterCard Payment</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">02:55PM</span>
+                                                <span class="d-block">Jul 6, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$140.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--danger">Failed</span>
+                                        </td>
+                                        <td>Payment Via MasterCard - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Payoneer</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">06:40PM</span>
+                                                <span class="d-block">Jul 7, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$65.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--success">Completed</span>
+                                        </td>
+                                        <td>Payment Via Payoneer - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Wise Transfer</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">12:10PM</span>
+                                                <span class="d-block">Jul 8, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$73.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--primary">Processing</span>
+                                        </td>
+                                        <td>Payment Via Wise Transfer - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Bitcoin Wallet</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">05:25PM</span>
+                                                <span class="d-block">Jul 9, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$310.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--success">Completed</span>
+                                        </td>
+                                        <td>Payment Via Bitcoin Wallet - USD</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span class="text--base-two fw-bold">Flutterwave</span>
+                                        </td>
+                                        <td>
+                                            <div>
+                                                <span class="d-block">04:05PM</span>
+                                                <span class="d-block">Jul 10, 2025</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="text--danger">$42.00 USD +</span>
+                                        </td>
+                                        <td data-label="Status">
+                                            <span class="badge badge--warning">Pending</span>
+                                        </td>
+                                        <td>Payment Via Flutterwave - USD</td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- Date Picker -->
+ <script src="assets/js/datepicker.js"></script>
+<!-- Odometer js -->
+<script src="assets/js/odometer.min.js"></script>
+<!--  -->
+<script src="assets/js/jquery.overlayScrollbars.min.js"></script>
+<!-- Appex chart -->
+ <script src="assets/js/apexcharts.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

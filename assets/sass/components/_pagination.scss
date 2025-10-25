@@ -1,0 +1,49 @@
+/* ================================= Pagination Css Start =========================== */
+.pagination {
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 35px; 
+  @include md-screen {
+    margin-top: 30px;
+  }
+  @include sm-screen {
+    margin-top: 32px;
+  }
+  .page-item {
+    &.active {
+      .page-link {
+        background-color: hsl(var(--base));
+        color: hsl(var(--base-two));
+        border-color: hsl(var(--base));
+      }
+    }
+    .page-link {
+      border: 1px solid hsl(var(--black) / 0.15);
+      margin: 0 5px;
+      border-radius: 5px;
+      height: 40px;
+      min-width: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: transparent;
+      font-weight: 500;
+      padding: 0 15px;
+      color: hsl(var(--black));
+      &.active,
+      &:hover {
+        background-color: hsl(var(--base));
+        color: hsl(var(--base-two));
+        border-color: hsl(var(--base));
+      }
+      &:focus {
+        box-shadow: none;
+      }
+      &.prev,
+      &.next{
+        width: auto;
+      }
+    }
+  }
+}
+/* ================================= Pagination Css End =========================== */

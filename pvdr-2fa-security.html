@@ -1,0 +1,223 @@
+<!-- meta tags and other links -->
+<!-- Header -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>FixoraX</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Tabler Icon -->
+  <link rel="stylesheet" href="assets/tabler-icon/tabler-icons.css">
+  <!-- Flat Icon -->
+  <link rel="stylesheet" href="assets/flaticon/flaticon_on_deman_services.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Date Picker -->
+   <link rel="stylesheet" href="assets/css/datepicker.min.css">
+   <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- OverlayScrollbars -->
+  <link rel="stylesheet" href="assets/css/OverlayScrollbars.min.css">
+  <!-- Apex chart -->
+   <link rel="stylesheet" href="assets/css/apexcharts.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="FixoraX"></div>
+</div>
+<!--==================== Preloader End ====================-->
+
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <a class="scroll-top"><i class="ti ti-arrow-up transform-0"></i></a>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+<main>
+    <div class="dashboard">
+        <!--==========================   Sidebar-menu Start  ==========================-->
+<div class="dashboard-sidbar">
+    <div class="dashboard-sidbar__logo">
+        <a href="index.html"><img src="assets/images/logo/logo.png" alt="logo"></a>
+        <button class="close-sidebar"><i class="ti ti-x transform-0"></i></button>
+    </div>
+    <ul class="dashboard-sidbar__list">
+        <li>
+            <a href="user-dashboard.html" class="active">
+                <i class="flaticon-dashboard"></i>
+                <span> Dashboard</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-orders.html">
+                <i class="flaticon-purchase-order"></i>
+                <span>My Orders</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-payment-history.html">
+             <i class="flaticon-transaction-history"></i>
+                <span>Payment History</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-transaction.html">
+                <i class="flaticon-transfer"></i>
+                <span>Transactions</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-profile-setting.html">
+                <i class="flaticon-setting"></i>
+                <span>Profile Settings</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-change-password.html">
+                <i class="flaticon-padlock"></i>
+                <span>Change Password</span>
+            </a>
+        </li>
+        <li>
+            <a href="user-2fa-security.html">
+                <i class="flaticon-headphones"></i>
+                <span>2FA Security</span>
+            </a>
+        </li>
+    </ul>
+</div>
+<!--==========================  Sidebar-menu End  ==========================-->
+        <div class="dashboard__inner">
+            <!--==========================   Header-2 Start  ==========================-->
+<div class="header-2">
+    <div class="header-2__left">
+        <div class="header-2__menu ">
+            <i class="ti ti-menu-2 transform-0"></i>
+        </div>
+        <h4 class="header-2__title">Provider Two-Factor Authentication</h4>
+    </div>
+
+    <div class="header-2__widgets">
+        <div class="header-2__widgets-btn">
+            <a href="user-dashboard.html"><i class="flaticon-home"></i></a>
+        </div>
+
+        <div class="header-2__widgets-profile">
+            <div class="dropdown">
+                <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <span><img src="assets/images/user.jpg" alt="image"></span>
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="user-profile-setting.html">Profile Setting</a></li>
+                    <li><a class="dropdown-item" href="user-change-password.html">Change Password</a></li>
+                    <li><a class="dropdown-item" href="user-two-factor.html">2FA Security</a></li>
+                    <li><a class="dropdown-item" href="#">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!--==========================  Header-2 End  ==========================-->
+            <!--========================== 2FA Settings Start ==========================-->
+            <div class="two-factor">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="two-fa-setting ">
+                            <p>Two factor authentication provides extra protection for your account by
+                                requiring a special code.</p>
+                            <p><strong>Note:</strong> You are only activating two factor authentication for
+                                the main password</p>
+                            <p>Have a smart phone? Use Google Authenticator</p>
+                            <div class="download-app">
+                                <a href="#">
+                                    <img src="assets/images/2fa/google-play.png" alt="Google Play">
+                                </a>
+                                <a href="#">
+                                    <img src="assets/images/2fa/app-store.png" alt="Google Play">
+                                </a>
+                            </div>
+                            <p class="fw-semibold text--base-two"><em>Android, Google Play and the
+                                        Google Play logo are trademarks of Google Inc Apple and the Apple
+                                        logo are trademarks of Apple registered in the US and zaher coumes
+                                        App Store is a service mark of Apple Inc.</em></p>
+                            <p>To enable two factor authentication, scan the QR code on the right using
+                                Google Authenticator. When you have successfully scanned the QR code, enter
+                                the token from Google Authenticator into the "verify token" field. We make
+                                sure you can generate tokens correctly before enabling two factor auth.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="two-factor__form">
+                            <div class="alert alert--base-two">
+                                <span class="alert__content w-100 ps-0"><small><strong>Use the QR code or setup
+                                            key on your Google Authenticator app to add your
+                                            account.</strong></small></span>
+                            </div>
+                            <div class="qr-code-img">
+                                <img src="assets/images/2fa/qr-code.jpg" alt="QR code">
+                            </div>
+                            <div class="account-setup-key">
+                                <div class="form-group mb-4">
+                                    <label class="form-label">Setup Key</label>
+                                    <div class="input-group referral-link overflow-hidden">
+                                        <input type="text" class="form-control" id="accountSetupKey"
+                                            value="HGTYERUBCG763" readonly>
+                                        <button class="btn btn--base px-3 account-setup-key__copy"><i
+                                                class="ti ti-copy"></i></button>
+                                    </div>
+                                </div>
+                                <form>
+                                    <label class="form-label" for="authenticatorOtp">Google Authenticator OTP
+                                        <span class="text--danger">*</span></label>
+                                    <input type="number" id="authenticatorOtp" class="form-control mb-3" required>
+                                    <button class="btn btn--base w-100">Submit</button>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!--========================== 2FA Settings End ==========================-->
+        </div>
+    </div>
+</main>
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- Date Picker -->
+ <script src="assets/js/datepicker.js"></script>
+<!-- Odometer js -->
+<script src="assets/js/odometer.min.js"></script>
+<!--  -->
+<script src="assets/js/jquery.overlayScrollbars.min.js"></script>
+<!-- Appex chart -->
+ <script src="assets/js/apexcharts.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

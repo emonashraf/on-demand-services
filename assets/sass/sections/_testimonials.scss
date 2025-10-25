@@ -1,0 +1,90 @@
+/* ======================  Clients-say Section Start  ======================*/
+.testimonial {
+    position: relative;
+    z-index: 1;
+
+    &__card {
+        position: relative;
+        padding: rem(30px) rem(24px);
+        z-index: 1;
+        margin: 1px;
+        max-height: 100%;
+
+
+        &::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background-color: hsl(var(--base-two)/0.08);
+            mask-image: var(--mask-img-5);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+            z-index: -1;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-color: hsl(var(--white));
+            mask-image: var(--mask-img-5);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+            z-index: -1;
+        }
+    }
+
+    &__top {
+        position: relative;
+        display: flex;
+        gap: rem(16px);
+
+        &::after {
+            content: "\efbe";
+            font-family: "tabler-icons";
+            position: absolute;
+            right: 5px;
+            top: 0;
+            font-size: clamp(50px, 7vw, 80px);
+            color: hsl(var(--black)/ 0.04);
+            line-height: 1;
+        }
+    }
+
+    &__thumb {
+        flex: 0 0 rem(80px);
+        height: rem(80px);
+        border-radius: 50%;
+        overflow: hidden;
+
+    }
+
+    &__info_wrap {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__info {
+        width: 100%;
+    }
+
+    &__date {
+        display: flex;
+        white-space: nowrap;
+        align-items: flex-end;
+        width: fit-content;
+    }
+
+    &__designation {
+        margin-bottom: rem(8px);
+    }
+
+    &__body {
+        margin-top: rem(24px);
+    }
+}
+
+/* ======================  Clients-say Section End  ======================*/

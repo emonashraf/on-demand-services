@@ -1,0 +1,60 @@
+/* ======================  About Start  ======================*/
+.about {
+    position: relative;
+    z-index: 1;
+    overflow-x: hidden;
+    &__thumb_wrap {
+        display: flex;
+        gap: rem(24px);
+    }
+
+    &__thumb {
+        mask-image: var(--mask-img-1);
+        mask-size: 100% 100%;
+        mask-repeat: no-repeat;
+        mask-position: center;
+        height: 100%;
+    }
+
+    &__thumb_two {
+        display: grid;
+        gap: rem(24px);
+
+        img {
+            mask-image: var(--mask-img-6);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+        }
+    }
+
+    &__thumb_text {
+        background-color: hsl(var(--base-two));
+        border-radius: 12px;
+        padding: rem(12px);
+        color: hsl(var(--white));
+        text-align: center;
+        @include sm-screen{
+            padding: rem(8px) rem(4px);
+        }
+
+        h4 {
+            color: hsl(var(--base));
+            font-size: rem(28px);
+            @include md-screen{
+                font-size: rem(22px);
+            }
+            @include sm-screen{
+                font-size: rem(18px);
+            }
+          
+        }
+        span{
+            @include sm-screen{
+                font-size: rem(14px);
+            }
+        }
+    }
+}
+
+/* ======================  About End  ======================*/

@@ -1,0 +1,120 @@
+/* ======================  Footer Start  ======================*/
+.footer {
+    position: relative;
+    background-color: hsl(var(--base-two));
+    overflow-x: hidden;
+
+    .logo {
+        margin-bottom: rem(20px);
+    }
+
+    .bg-img {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        opacity: 0.1;
+        background-position: top center;
+    }
+
+    &__subscribtion {
+
+        &_inner {
+            border-bottom: 2px solid hsl(var(--border-color)/ 0.1);
+        }
+
+        .input-group {
+            width: 100%;
+            background-color: hsl(var(--white));
+        }
+
+        .form-control {
+            padding: 24px;
+            @include sm-screen {
+                padding: 20px;
+            }
+        }
+
+        .input-group-text {
+            font-size: 20px;
+            font-weight: 500;
+
+            @include sm-screen {
+                font-size: rem(18px);
+            }
+        }
+    }
+
+    &__title {
+        color: hsl(var(--white));
+        text-align: center;
+        margin-bottom: rem(20px);
+    }
+
+    &__menu {
+        display: grid;
+        gap: rem(14px);
+    }
+
+    &__item_title {
+        color: hsl(var(--white));
+        margin-bottom: rem(30px);
+        position: relative;
+
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            height: 3px;
+            width: 60px;
+            background-color: hsl(var(--base));
+        }
+    }
+
+    &__menu_link {
+        position: relative;
+        color: hsl(var(--white)/ 0.8);
+        padding-left: 34px;
+        transition: 0.3s;
+
+        &::after {
+            content: "\ea1f";
+            font-family: "tabler-icons";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: rem(16px);
+            transition: 0.3s;
+        }
+
+        &:hover {
+            color: hsl(var(--base));
+        }
+    }
+
+    &__desc {
+        color: hsl(var(--white));
+        font-size: rem(18px);
+    }
+
+    &__bottom {
+        text-align: center;
+        background-color: hsl(var(--white) / 0.03);
+        padding: rem(30px);
+        color: hsl(var(--white));
+
+        a {
+            color: hsl(var(--base));
+        }
+    }
+
+    .social-list {
+        margin-top: rem(28px);
+    }
+}
+
+/* ======================  Footer End  ======================*/

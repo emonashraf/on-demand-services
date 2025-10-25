@@ -1,0 +1,264 @@
+/* ====================== Section Heading ==================== */
+.section-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 50px;
+  max-width: rem(750px);
+  margin-inline: auto;
+  gap: rem(20px);
+  text-align: center;
+
+  @include lg-screen {
+    padding-bottom: 40px;
+  }
+
+  @include md-screen {
+    padding-bottom: 30px;
+  }
+
+  @include sm-screen {
+    padding-bottom: 30px;
+  }
+
+  &__title {
+    color: hsl(var(--base-two));
+  }
+
+  &__icon {
+    max-width: rem(20px) !important;
+    fill: none;
+
+    .icon-1 {
+      fill: hsl(var(--base));
+    }
+
+    .icon-2 {
+      fill: hsl(var(--base-two));
+    }
+  }
+
+  &__name {
+    width: 100%;
+    color: hsl(var(--base-two));
+    font-size: rem(18px);
+    font-weight: 500;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    margin-bottom: rem(12px);
+  }
+
+  ul {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+
+    @include msm-screen {
+      flex-direction: column;
+    }
+
+    li {
+      width: calc(50% - 10px);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      position: relative;
+
+      padding-left: rem(40px);
+      color: hsl(var(--body-color-2));
+
+      @include msm-screen {
+        width: 100%;
+      }
+
+      &::before {
+        content: "\ea5e";
+        font-family: "tabler-icons";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 15px;
+        width: rem(22px);
+        height: rem(22px);
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        font-size: rem(20px);
+        color: hsl(var(--white));
+        background-color: hsl(var(--base));
+        line-height: 1;
+      }
+
+      &:nth-child(4n+2),
+      &:nth-child(4n+3) {
+        &::before {
+          background-color: hsl(var(--base-two));
+        }
+      }
+    }
+  }
+
+  &__desc {
+    max-width: 670px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+    font-size: clampCal(16px, 18px);
+    margin-top: rem(18px);
+
+  }
+
+  &__btn {
+    display: flex;
+    gap: rem(24px);
+    margin-top: rem(40px);
+    flex-wrap: wrap;
+
+
+    @include md-screen {
+      margin-top: rem(30px);
+    }
+  }
+
+  // style between
+  &.style-between {
+    max-width: 100%;
+    justify-content: space-between !important;
+    text-align: start;
+    flex-wrap: wrap;
+
+    @include msm-screen {
+      justify-content: center !important;
+      flex-direction: column;
+
+      .section-heading__name {
+        justify-content: center !important;
+      }
+    }
+
+    .section-heading {
+      &__name {
+        justify-content: start;
+      }
+    }
+  }
+
+  &.style-left {
+    max-width: 100%;
+    justify-content: start !important;
+    text-align: left;
+
+    .section-heading {
+      &__name {
+        justify-content: start;
+      }
+    }
+  }
+}
+
+/* ====================== Section Heading End==================== */
+/* ======================  Tabler Icon Start  ======================*/
+.ti {
+  font-size: 1.2em;
+  transform: translateY(15%);
+
+  &.transform-0 {
+    transform: translate(0);
+  }
+
+  &.transform-1 {
+    transform: translateY(5%);
+  }
+
+  &.transform-2 {
+    transform: translateY(10%);
+  }
+
+  display: inline-flex;
+}
+
+/* ======================  Tabler Icon End  ======================*/
+/* ======================  avater Start  ======================*/
+.avater_list {
+  display: flex;
+
+  .avater {
+    width: 60px;
+    height: 60px;
+    background-color: hsl(var(--base));
+    border-radius: 50%;
+
+    &:not(:first-child) {
+      margin-left: -18px;
+    }
+
+    @include md-screen {
+      width: rem(40px);
+      height: rem(40px);
+
+      &:not(:first-child) {
+        margin-left: -12px;
+      }
+    }
+
+
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: 2px solid hsl(var(--white));
+      border-radius: inherit;
+
+    }
+
+    &:last-child {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+    }
+
+    .avater_number {
+      color: hsl(var(--base-two));
+    }
+  }
+}
+
+/* ======================  avater End  ======================*/
+/* ======================  Pattenr Start  ======================*/
+.pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.025;
+}
+
+/* ======================  Pattenr End  ======================*/
+
+.slide-transition {
+  transition-timing-function: linear;
+}
+
+.inner-slide-element {
+  width: auto;
+  display: inline-block;
+  padding: 0 15px;
+}
+
+/* ======================  start Ratting Start  ======================*/
+.rating-star {
+  display: flex;
+  align-items: center;
+  gap: rem(4px);
+
+  i {
+    color: hsl(var(--warning));
+  }
+}
+/* ======================  start Ratting End  ======================*/

@@ -1,0 +1,41 @@
+/* ======================  Brand-logo Start  ======================*/
+
+.brand_logo {
+    padding-block: rem(32px);
+    position: relative;
+    overflow: hidden;
+
+    &::after,
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        height: 115%;
+        width: 100px;
+        z-index: 2;
+    }
+
+    &::before {
+        left: -30px;
+        background: linear-gradient(80deg, hsl(var(--base-l-800)) 50%, transparent 100%);
+    }
+
+    &::after {
+        right: -30px;
+        background: linear-gradient(-80deg, hsl(var(--base-l-800)) 50%, transparent 100%);
+    }
+
+    &__thumb {
+        position: relative;
+        max-width: rem(180px);
+        &::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+    }
+}
+
+
+/* ======================  Brand-logo End  ======================*/

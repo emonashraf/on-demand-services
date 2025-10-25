@@ -1,0 +1,198 @@
+/* ================================= Dashboard Fulid Sidebar Css Start =========================== */
+.sidebar {
+  position: sticky;
+  top: 60px;
+&.blog-sidebar{
+display: flex;
+flex-direction: column;
+gap: rem(24px);
+}
+  .offcanvas-header {
+    background-color: hsl(var(--base-l-900));
+    padding: rem(20px);
+  }
+
+  &__inner {
+    width: 100%;
+  }
+
+  &__body {
+    width: 100%;
+    display: grid;
+    gap: 24px;
+
+    .input--group {
+      background-color: hsl(var(--white));
+    }
+
+    .form--control {
+      padding: rem(12px) rem(20px) !important;
+    }
+
+    .input--group {
+      padding: 0;
+
+      .input-group-right-icon {
+        right: rem(14px);
+      }
+    }
+
+    .btn {
+      &__txt {
+        padding: 12px;
+      }
+    }
+
+    .select2-container .select2-selection--single {
+      height: 48px;
+    }
+  }
+
+  &__title {
+    margin-bottom: rem(20px);
+  }
+
+  &__item {
+    padding: rem(24px);
+    border-radius: rem(12px);
+    background-color: hsl(var(--black)/ 0.009);
+    border: 1px solid hsl(var(--base-two) / 0.15);
+    width: 100%;
+
+    @include lg-screen {
+      padding: rem(20px);
+    }
+
+    &_body {
+      display: flex;
+      flex-direction: column;
+      gap: rem(16px);
+    }
+  }
+
+  &.navbar {
+    padding: 0;
+  }
+
+  .social-list__link {
+    background: hsl(var(--base));
+    color: hsl(var(--text-colo-2));
+
+    &:hover {
+      background: hsl(var(--base-d-200));
+    }
+  }
+
+  .sidebar__topbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+
+    form {
+      width: 100%;
+    }
+
+    .navbar-toggler {
+      white-space: nowrap;
+      background-color: hsl(var(--base));
+      color: hsl(var(--base-two));
+      font-size: rem(20px);
+      padding: rem(10px) rem(20px);
+      border-radius: 12px;
+
+      i {
+        font-size: rem(22px) !important;
+        color: hsl(var(--base-two));
+      }
+
+      span {
+        @include xsm-screen {
+          display: none;
+        }
+      }
+    }
+  }
+
+}
+
+.resent-post {
+  display: grid;
+
+  &__item {
+    display: flex;
+    gap: rem(12px);
+    @include xl-screen{
+      flex-direction: column;
+    }
+    @include md-screen{
+      flex-direction: row;
+    }
+    @include xsm-screen{
+      flex-direction: column;
+    }
+    &:not(:last-child) {
+      border-bottom: 1.5px solid hsl(var(--border-color));
+      margin-bottom: 16px;
+      padding-bottom: 16px;
+
+    }
+  }
+
+  &__thumb {
+    flex: 0 0  100px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+  }
+
+  &__body {
+    span {
+      color: hsl(var(--body-color));
+      margin-bottom: rem(6px);
+    }
+
+    p {
+      color: hsl(var(--body-color-2));
+      transition: 0.3s;
+
+      &:hover {
+        color: hsl(var(--base));
+      }
+    }
+  }
+}
+
+// 
+.services_check {
+  display: grid;
+  gap: rem(12px);
+
+  .form-check-input {
+    border-radius: 50%;
+    border: 2px solid hsl(var(--base-two));
+  }
+
+  .form-check-label {
+    width: 100%;
+    background-color: hsl(var(--black)/ 0.02);
+    padding: rem(16px);
+    border-radius: rem(8px);
+  }
+}
+
+// 
+.services_star_check {
+  display: grid;
+  gap: rem(16px);
+
+  .form-check-input {
+    margin-right: 12px;
+    transform: translateY(15%);
+  }
+}
+
+/* ============ User Profile Css Start ============ */

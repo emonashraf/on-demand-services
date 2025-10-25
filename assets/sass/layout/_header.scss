@@ -1,0 +1,361 @@
+/* ======================  Header Start  ======================*/
+
+.logo {
+    max-width: rem(180px) !important;
+
+    img {
+        max-width: 100%;
+    }
+
+    @include md-screen {
+        max-width: rem(150px);
+    }
+}
+
+.header {
+    position: relative;
+
+    .navbar {
+        position: absolute;
+        background-color: hsl(var(--white) / 0.03);
+        top: 0;
+        width: 100%;
+        z-index: 4;
+        padding-block: rem(17px);
+    }
+
+    &.sticky {
+        .navbar {
+            position: fixed;
+            background: hsl(var(--base-two));
+            box-shadow: var(--box-shadow);
+            padding: 10px 0;
+            animation: slide-down .3s;
+        }
+    }
+
+    .navbar-nav {
+        margin-inline: auto;
+
+        @include lg-min-screen {
+            gap: rem(40px);
+        }
+
+
+        @include lg-screen {
+            width: 100%;
+            order: 1;
+        }
+    }
+
+    .nav-item {
+        position: relative;
+
+        &:hover,
+        &.active {
+            &::before {
+                color: hsl(var(--base)) !important;
+            }
+        }
+
+        &:has(.submenu) {
+            &.open {
+                &::before {
+                    @include lg-screen {
+                        transform: translateY(0) rotate(180deg);
+                    }
+                }
+            }
+
+            &::before {
+                content: "\ea5f";
+                font-family: "tabler-icons";
+                position: absolute;
+                top: 50%;
+                right: -20px;
+                transform-origin: center;
+                background-color: transparent;
+                transform: translateY(-50%) rotate(0deg);
+                transition: 0.3s;
+                border: 0;
+                line-height: 1;
+                font-size: rem(20px);
+                color: hsl(var(--white));
+
+                @include lg-screen {
+                    right: 12px;
+                    top: 14px;
+                    transform: rotate(0deg);
+                    color: hsl(var(--base-two));
+
+                }
+            }
+        }
+
+        @include lg-min-screen {
+            &:hover {
+                &::before {
+                    transform: translateY(-50%) rotate(180deg);
+                }
+
+                .submenu {
+                    opacity: 1;
+                    visibility: visible;
+                    top: 100%;
+                    transform: scaleY(1);
+                }
+            }
+
+            &:not(:has(.submenu)) {
+                .nav-link {
+                    position: relative;
+
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        left: 0;
+                        bottom: 0;
+                        width: 0;
+                        height: 2px;
+                        background-color: hsl(var(--base));
+                        transition: 0.3s;
+                    }
+
+                    &:hover,
+                    &.active {
+                        &::before {
+                            width: 100%;
+                        }
+                    }
+
+                }
+
+            }
+
+        }
+    }
+
+    .nav-link {
+        display: inline-block;
+        color: hsl(var(--white)) !important;
+        font-weight: 500;
+        padding: 0 !important;
+        font-size: rem(16px);
+
+        &:hover,
+        &.active {
+            color: hsl(var(--base)) !important;
+
+        }
+
+        @include lg-screen {
+            padding: rem(14px) rem(14px) !important;
+            background-color: hsl(var(--black) / 0.04);
+            margin-bottom: rem(6px);
+            border-radius: rem(8px);
+            background-color: hsl(var(--base-two)/ 0.04);
+            width: 100%;
+            color: hsl(var(--base-two)) !important;
+
+            &.active,
+            &:hover {
+                background-color: hsl(var(--base-two));
+                color: hsl(var(--base)) !important;
+            }
+        }
+    }
+
+    .submenu {
+        position: relative;
+
+        @include lg-screen {
+            margin-left: 10px;
+            display: none;
+        }
+
+        @include lg-min-screen {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            gap: rem(4px);
+            top: 100%;
+            left: 0;
+            padding: rem(8px);
+            color: hsl(var(--body-color-2));
+            background-color: hsl(var(--white));
+            border: rem(1px) solid hsl(var(--black) / 0.1);
+            border-radius: rem(6px);
+            min-width: rem(150px);
+            width: fit-content;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transform-origin: top;
+            transform: scaleY(0);
+            transition: 0.3s;
+
+            &.submenu-left {
+                left: auto !important;
+                right: 0 !important;
+            }
+
+            .nav-item {
+                display: flex;
+                align-items: center;
+                gap: rem(5px);
+                background-color: hsl(var(--black) / 0.02);
+                border: rem(1px) solid hsl(var(--black) / 0.02);
+                border-radius: rem(4px);
+                padding-right: rem(20px);
+                cursor: pointer;
+                transition: .3s;
+
+                &:hover {
+                    background-color: hsl(var(--base) / 0.1);
+                }
+
+                &:hover {
+                    &>.submenu {
+                        opacity: 1 !important;
+                        visibility: visible !important;
+                        transform: scaleY(1);
+                    }
+                }
+
+                &>.submenu {
+                    position: absolute;
+                    left: 101%;
+                    top: 0 !important;
+                    opacity: 0 !important;
+                    visibility: hidden !important;
+                    transform-origin: top;
+                    transform: scaleY(0);
+                    transition: 0.3s;
+                }
+
+                &::before {
+                    right: 10px !important;
+                }
+            }
+
+            .nav-link {
+                padding: rem(8px) !important;
+                color: hsl(var(--body-color)) !important;
+            }
+        }
+    }
+}
+
+.offcanvas-body {
+    align-items: center;
+
+    @include lg-screen {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+.offcanvas-header {
+    background-color: hsl(var(--base-two));
+    padding-block: rem(6px);
+
+    .close-btn {
+        color: hsl(var(--white)) !important;
+        font-size: rem(30px);
+    }
+}
+
+.navbar-toggler,
+.btn-close {
+    border: none;
+
+    &:focus {
+        box-shadow: none;
+    }
+}
+
+.navbar-toggler {
+    i {
+        color: hsl(var(--white));
+        font-size: rem(40px) !important;
+    }
+}
+
+
+.header__widgets {
+    background-color: hsl(var(--base));
+    display: flex;
+    align-items: center;
+    border-radius: rem(8px);
+    padding: rem(16px);
+
+
+
+    &_item {
+        position: relative;
+
+        @include lg-min-screen {
+            &:not(:last-child) {
+                padding-right: 20px;
+                margin-right: 20px;
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    right: 0;
+                    top: 0;
+                    background-color: hsl(var(--base-two));
+                    width: 2px;
+                    height: 22px;
+                }
+            }
+        }
+    }
+
+    .select2-dropdown {
+        transform: translate(-16px, 12px) !important;
+    }
+
+    .select2-selection__arrow {
+        width: 22px !important;
+    }
+
+    .select2.select2-container .selection {
+        width: 100%;
+        min-width: fit-content;
+    }
+
+    .select2-container--default .select2-selection--single {
+        background-color: transparent;
+        border: 0;
+        padding: 0 18px 0 0;
+    }
+
+    @include lg-screen {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+
+    .header__login {
+        .dropdown-toggle::after {
+            display: none;
+        }
+
+        .account_btn {
+            color: hsl(var(--base-two));
+        }
+
+        i {
+            color: hsl(var(--base-two));
+            font-size: rem(30px);
+        }
+    }
+
+}
+
+
+/* ======================  Header End  ======================*/

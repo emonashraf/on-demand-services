@@ -1,0 +1,425 @@
+/* ======================  Banner Start  ======================*/
+.banner {
+    position: relative;
+    z-index: 1;
+    background-color: hsl(var(--base-two));
+    padding-top: 220px;
+
+    @include md-screen {
+        padding-top: rem(180px);
+    }
+
+    @include sm-screen {
+        padding-top: rem(140px);
+    }
+
+    .bg-img {
+        position: absolute;
+        top: 150px;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        opacity: 0.08;
+        background-position: top center;
+    }
+
+    &__inner {
+        position: relative;
+    }
+
+    &__content {
+        position: relative;
+    }
+
+    &__star_icons_wrap {
+        position: absolute;
+        left: -12%;
+        top: -4%;
+
+        @include xxl-screen {
+            left: 0;
+            top: -14%;
+        }
+
+        @include sm-screen {
+            left: 4%;
+            top: -5%;
+        }
+    }
+
+    &__star_icons {
+
+        position: relative;
+        display: inline-block;
+        left: -10%;
+
+        @include lg-screen {
+            transform: scale(0.8);
+        }
+
+        @include sm-screen {
+            transform: scale(0.5);
+        }
+
+
+        .star_icon_2 {
+            width: 60px;
+            height: 60px;
+            background-color: hsl(var(--base));
+            animation: scale_up 3s linear infinite;
+            clip-path: polygon(59.9913px 30.3135px, 59.9913px 30.3135px, 53.1412408px 31.0900929px, 47.5291304px 31.9783872px, 43.0141896px 33.1191663px, 39.4556392px 34.6532136px, 36.7127px 36.7213125px, 34.6445928px 39.4642464px, 33.1105384px 43.0227987px, 31.9697576px 47.5377528px, 31.0814712px 53.1498921px, 30.3049px 60px, 30.3049px 60px, 29.528301708px 53.1498921px, 28.639993664px 47.5377528px, 27.499196116px 43.0227987px, 25.965129312px 39.4642464px, 23.8970135px 36.7213125px, 21.154068928px 34.6532136px, 17.595515844px 33.1191663px, 13.080574496px 31.9783872px, 7.468465132px 31.0900929px, 0.61840800000001px 30.3135px, 0.618408px 30.3135px, 7.468465132px 29.536928607px, 13.080574496px 28.648640856px, 17.595515844px 27.507856389px, 21.154068928px 25.973794848px, 23.8970135px 23.905675875px, 25.965129312px 21.162719112px, 27.499196116px 17.604144201px, 28.639993664px 13.089170784px, 29.528301708px 7.477018503px, 30.3049px 0.62690700000001px, 30.3049px 0.626907px, 31.0814712px 7.477013103px, 31.9697576px 13.089151584px, 33.1105384px 17.604106401px, 34.6445928px 21.162661512px, 36.7127px 23.905600875px, 39.4556392px 25.973708448px, 43.0141896px 27.507768189px, 47.5291304px 28.648564056px, 53.1412408px 29.536880007px, 59.9913px 30.3135px);
+
+        }
+
+        .star_icon_1 {
+            position: absolute;
+            top: -30%;
+            left: -20px;
+            width: 50px;
+            height: 50px;
+            background-color: hsl(var(--white));
+            animation: scale_up 2s linear infinite;
+            clip-path: polygon(50.46% 10.921%, 50.46% 10.921%, 50.668% 12.549%, 50.881% 14.129%, 51.101% 15.66%, 51.327% 17.145%, 51.562% 18.583%, 51.805% 19.975%, 52.058% 21.323%, 52.322% 22.627%, 52.597% 23.887%, 52.885% 25.105%, 52.885% 25.105%, 53.374% 26.972%, 53.904% 28.743%, 54.477% 30.419%, 55.099% 32.004%, 55.773% 33.501%, 56.503% 34.912%, 57.293% 36.24%, 58.149% 37.488%, 59.073% 38.659%, 60.07% 39.756%, 60.07% 39.756%, 61.14% 40.777%, 62.283% 41.724%, 63.501% 42.6%, 64.798% 43.41%, 66.175% 44.158%, 67.636% 44.848%, 69.184% 45.485%, 70.82% 46.072%, 72.549% 46.614%, 74.371% 47.116%, 74.371% 47.116%, 75.56% 47.41%, 76.79% 47.692%, 78.063% 47.962%, 79.378% 48.221%, 80.737% 48.471%, 82.141% 48.711%, 83.589% 48.943%, 85.084% 49.168%, 86.626% 49.387%, 88.215% 49.6%, 88.215% 49.6%, 86.626% 49.813%, 85.084% 50.032%, 83.589% 50.257%, 82.141% 50.489%, 80.737% 50.729%, 79.378% 50.978%, 78.063% 51.238%, 76.79% 51.508%, 75.56% 51.79%, 74.371% 52.084%, 74.371% 52.084%, 72.549% 52.586%, 70.82% 53.128%, 69.184% 53.715%, 67.636% 54.352%, 66.175% 55.042%, 64.798% 55.79%, 63.501% 56.6%, 62.283% 57.476%, 61.14% 58.423%, 60.07% 59.444%, 60.07% 59.444%, 59.073% 60.54%, 58.149% 61.711%, 57.293% 62.959%, 56.503% 64.287%, 55.772% 65.699%, 55.099% 67.195%, 54.477% 68.781%, 53.904% 70.457%, 53.374% 72.228%, 52.885% 74.095%, 52.885% 74.095%, 52.597% 75.313%, 52.322% 76.573%, 52.058% 77.876%, 51.805% 79.224%, 51.562% 80.616%, 51.327% 82.054%, 51.101% 83.538%, 50.881% 85.069%, 50.668% 86.648%, 50.46% 88.277%, 50.46% 88.277%, 50.252% 86.648%, 50.038% 85.069%, 49.819% 83.538%, 49.592% 82.054%, 49.357% 80.616%, 49.114% 79.224%, 48.861% 77.876%, 48.597% 76.573%, 48.322% 75.313%, 48.035% 74.095%, 48.035% 74.095%, 47.545% 72.228%, 47.016% 70.457%, 46.442% 68.781%, 45.821% 67.195%, 45.147% 65.699%, 44.417% 64.288%, 43.626% 62.959%, 42.771% 61.711%, 41.847% 60.54%, 40.85% 59.444%, 40.85% 59.444%, 39.78% 58.423%, 38.637% 57.476%, 37.418% 56.6%, 36.122% 55.79%, 34.744% 55.042%, 33.283% 54.352%, 31.736% 53.715%, 30.099% 53.128%, 28.371% 52.586%, 26.548% 52.084%, 26.548% 52.084%, 25.359% 51.79%, 24.129% 51.508%, 22.856% 51.238%, 21.541% 50.978%, 20.181% 50.729%, 18.778% 50.489%, 17.328% 50.257%, 15.833% 50.032%, 14.291% 49.813%, 12.702% 49.6%, 12.702% 49.6%, 14.291% 49.387%, 15.833% 49.168%, 17.328% 48.943%, 18.778% 48.711%, 20.181% 48.471%, 21.541% 48.221%, 22.856% 47.962%, 24.129% 47.692%, 25.359% 47.41%, 26.548% 47.116%, 26.548% 47.116%, 28.371% 46.614%, 30.099% 46.072%, 31.736% 45.485%, 33.283% 44.848%, 34.744% 44.158%, 36.122% 43.41%, 37.418% 42.6%, 38.637% 41.724%, 39.78% 40.777%, 40.85% 39.756%, 40.85% 39.756%, 41.847% 38.659%, 42.771% 37.488%, 43.626% 36.24%, 44.417% 34.912%, 45.147% 33.501%, 45.821% 32.004%, 46.442% 30.419%, 47.016% 28.743%, 47.545% 26.972%, 48.035% 25.105%, 48.035% 25.105%, 48.322% 23.887%, 48.597% 22.627%, 48.861% 21.323%, 49.114% 19.975%, 49.357% 18.583%, 49.592% 17.145%, 49.819% 15.66%, 50.038% 14.129%, 50.252% 12.549%, 50.46% 10.921%);
+        }
+
+        .star_icon_3 {
+            position: absolute;
+            top: -50%;
+            right: -20px;
+            width: 50px;
+            height: 50px;
+            background-color: hsl(var(--white));
+            animation: scale_up 2s linear infinite;
+            clip-path: polygon(98.559% 50.985%, 98.559% 50.985%, 87.347% 52.256%, 78.162% 53.71%, 70.773% 55.577%, 64.948% 58.088%, 60.459% 61.473%, 57.074% 65.962%, 54.564% 71.786%, 52.696% 79.175%, 51.243% 88.36%, 49.971% 99.572%, 49.971% 99.572%, 48.7% 88.36%, 47.246% 79.175%, 45.379% 71.786%, 42.868% 65.962%, 39.484% 61.473%, 34.994% 58.088%, 29.17% 55.577%, 21.781% 53.71%, 12.596% 52.256%, 1.385% 50.985%, 1.385% 50.985%, 12.596% 49.714%, 21.781% 48.26%, 29.17% 46.393%, 34.994% 43.882%, 39.484% 40.497%, 42.868% 36.008%, 45.379% 30.184%, 47.246% 22.794%, 48.7% 13.609%, 49.971% 2.398%, 49.971% 2.398%, 51.243% 13.609%, 52.696% 22.794%, 54.564% 30.184%, 57.074% 36.008%, 60.459% 40.497%, 64.948% 43.882%, 70.773% 46.393%, 78.162% 48.26%, 87.347% 49.714%, 98.559% 50.985%);
+        }
+
+    }
+
+    &__content {
+        @include md-screen {
+            text-align: center;
+        }
+    }
+
+    .swiper-slide-active {
+
+        .banner__thumb_wrap,
+        .banner__subtitle,
+        .banner__title,
+        .banner__desc {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    &__subtitle {
+        color: hsl(var(--base));
+        font-weight: 500;
+        font-size: rem(18px);
+        padding-left: 120px;
+        position: relative;
+        margin-bottom: rem(12px);
+        transform: translateY(-100px);
+        opacity: 0;
+        transition: 0.7s;
+
+        @include md-screen {
+            padding-left: rem(70px);
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100px;
+            height: 2px;
+            background: hsl(var(--white));
+            border-radius: 3px;
+            transform: translateY(-50%);
+
+            @include md-screen {
+                width: rem(60px);
+            }
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            left: 82px;
+            top: 50%;
+            height: 12px;
+            width: 12px;
+            border-top: 2px solid hsl(var(--white));
+            border-right: 2px solid hsl(var(--white));
+            border-top-right-radius: 4px;
+            transform: rotate(45deg) translateY(-70%);
+
+            @include md-screen {
+                left: 42px;
+            }
+        }
+    }
+
+    &__title {
+        color: hsl(var(--white));
+        margin-bottom: 24px;
+        transform: translateY(100px);
+        opacity: 0;
+        transition: 0.7s;
+
+        @include sm-screen {
+            margin-bottom: rem(14px);
+        }
+
+        span {
+            color: hsl(var(--base));
+        }
+    }
+
+    &__desc {
+        margin-bottom: 36px;
+        color: hsl(var(--white));
+        transform: translateY(100px);
+        opacity: 0;
+        transition: 0.7s;
+
+        @include sm-screen {
+            margin-bottom: rem(22px);
+        }
+    }
+
+    &__form {
+        margin-bottom: rem(36px);
+
+        @include sm-screen {
+            margin-bottom: rem(22px);
+        }
+
+        .input-group {
+            background-color: hsl(var(--white));
+        }
+
+        .input-group-text {
+            i {
+                font-size: rem(30px);
+            }
+        }
+    }
+
+    &__avater {
+        display: flex;
+        align-items: center;
+        gap: rem(16px);
+
+        &_text {
+            color: hsl(var(--white));
+        }
+
+        @include md-screen {
+            justify-content: center;
+        }
+    }
+
+    &__avater_text {
+        font-weight: 500;
+    }
+
+    &__thumb_inner {
+        position: relative;
+        display: flex;
+        gap: rem(24);
+        padding: rem(8px);
+    }
+
+    &__thumb_wrap {
+        display: grid;
+        gap: rem(20px);
+        width: 100%;
+        transition: 0.7s;
+        opacity: 0;
+
+        &:nth-child(1) {
+            transform: translatey(-100px);
+
+        }
+
+        &:nth-child(2) {
+            transform: translatey(100px);
+        }
+    }
+
+
+    &__thumb {
+        border-radius: rem(16px);
+        position: relative;
+
+        &::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            background-color: hsl(var(--white));
+            mask-image: var(--mask-img-1);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+            z-index: -1;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 5px;
+            mask-image: var(--mask-img-1);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+        }
+
+    }
+    &__info {
+        display: flex;
+        align-items: center;
+        background-color: hsl(var(--white));
+        gap: rem(8px);
+        padding: rem(8px) rem(12px);
+        border-radius: 12px;
+
+        &_icon {
+            width: rem(38px);
+            height: rem(38px);
+            display: grid;
+            place-items: center;
+            background-color: hsl(var(--base));
+            border-radius: 50px;
+
+            i {
+                font-size: rem(26px);
+            }
+        }
+    }
+
+    &__rotated_text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        .text-inner {
+            --circle-logo: 110px;
+            --text-size: 38px;
+            --word-spacing: 8px;
+            --letter-spacing: 4px;
+            animation: circle_rated 15s linear infinite;
+            position: relative;
+            border-radius: 50%;
+            z-index: 22;
+            fill: hsl(var(--base));
+            width: var(--circle-logo);
+            height: var(--circle-logo);
+            margin: 0px auto 0;
+
+
+            @include sm-screen {
+                --circle-logo: 90px;
+                --text-size: 36px;
+                --word-spacing: 10px;
+                --letter-spacing: 5px;
+            }
+
+            svg {
+                width: var(--circle-logo);
+                max-width: 100%;
+                height: auto;
+                overflow: visible;
+                word-spacing: var(--word-spacing);
+                transform: rotate(0) scaleX(1) scaleY(1);
+                position: relative;
+                background-color: hsl(var(--base));
+                border-radius: 50%;
+                padding: 16px;
+            }
+
+            text {
+                fill: hsl(var(--base-two));
+                direction: ltr;
+                transition: 0.3s stroke, 0.3s stroke-width, 0.3s fill;
+                font-size: var(--text-size);
+                font-weight: 600;
+                position: relative;
+                z-index: 2;
+                letter-spacing: var(--letter-spacing);
+                text-transform: uppercase;
+                font-style: normal;
+            }
+        }
+    }
+
+    &__rotated_icon {
+        position: absolute;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        left: 50%;
+        display: inline-block;
+        line-height: 0;
+        z-index: 111;
+        background-color: hsl(var(--base-two));
+        padding: rem(10px);
+        border-radius: 50%;
+
+
+        i {
+            color: hsl(var(--white));
+            font-size: rem(50px);
+
+            @include sm-screen {
+                font-size: rem(34px);
+            }
+        }
+    }
+
+    .banner__swiper_btn {
+        width: 48px;
+        height: 80px;
+        position: absolute;
+        right: -100px;
+        top: 50%;
+        z-index: 2;
+        transform: translateY(-50%);
+
+        @include xxl-screen {
+            right: -50px;
+        }
+
+        @include xl-screen {
+            width: 40px;
+            height: 60px;
+            right: -40px;
+        }
+
+        @include lg-screen {
+            display: none;
+        }
+    }
+
+    .custom-prev {
+        background-color: hsl(var(--white));
+        top: 0;
+    }
+
+    .custom-next {
+        top: 100%;
+    }
+
+}
+.outline-text {
+    font-size: 80px;
+    line-height: 1;
+    font-weight: 600;
+    color: transparent;
+    -webkit-text-stroke: 1px hsl(var(--base-two));
+}
+/* ======================  Banner End  ======================*/
+

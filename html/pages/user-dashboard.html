@@ -1,0 +1,221 @@
+<!-- meta tags and other links -->
+<!-- Header -->
+@@include('../layout/_template-top.html')
+
+
+<main>
+   <div class="dashboard">
+      @@include('../layout/_user-sidebar-menu.html')
+      <div class="dashboard__inner">
+         @@include('../layout/_header-2.html',{
+         "headerTitle": "Dashboard"
+         })
+         <div class="row gy-4">
+            <div class="col-sm-6 col-xl-3">
+               <a href="#" class="dashboard-widgets">
+                  <div class="dashboard-widgets__content">
+                     <p class="dashboard-widgets__title">Total Order</p>
+                     <h4 class="dashboard-widgets__amount">60</h4>
+                  </div>
+                  <div class="dashboard-widgets__icon">
+                     <i class="flaticon-overview"></i>
+                  </div>
+               </a>
+            </div>
+            <div class="col-sm-6 col-xl-3">
+               <a href="#" class="dashboard-widgets">
+                  <div class="dashboard-widgets__content">
+                     <p class="dashboard-widgets__title">Completed Order</p>
+                     <h4 class="dashboard-widgets__amount">30</h4>
+                  </div>
+                  <div class="dashboard-widgets__icon">
+                     <i class="flaticon-package"></i>
+                  </div>
+               </a>
+            </div>
+            <div class="col-sm-6 col-xl-3">
+               <a href="#" class="dashboard-widgets">
+                  <div class="dashboard-widgets__content">
+                     <p class="dashboard-widgets__title">Pending Order</p>
+                     <h4 class="dashboard-widgets__amount">10</h4>
+                  </div>
+                  <div class="dashboard-widgets__icon">
+                     <i class="flaticon-pending"></i>
+                  </div>
+               </a>
+            </div>
+            <div class="col-sm-6 col-xl-3">
+               <a href="#" class="dashboard-widgets">
+                  <div class="dashboard-widgets__content">
+                     <p class="dashboard-widgets__title">Cancel Order </p>
+                     <h4 class="dashboard-widgets__amount">15</h4>
+                  </div>
+                  <div class="dashboard-widgets__icon">
+                     <i class="flaticon-cancel"></i>
+                  </div>
+               </a>
+            </div>
+
+
+         </div>
+         <div class="row gy-4">
+            <div class="col-xxl-7">
+               <div class="dashboard-graph">
+                  <div class="dashboard-graph__header">
+                     <h6 class="dashboard-graph__title">Weekly Work Summery</h6>
+                     <div class="dropdown">
+                        <button class=" dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                           Weekly
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                           <li><a class="dropdown-item" href="#">Weekly</a></li>
+                           <li><a class="dropdown-item" href="#">Monthly</a></li>
+                           <li><a class="dropdown-item" href="#">Yearly</a></li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div id="dashboard-graph__chart"></div>
+               </div>
+            </div>
+            <div class="col-xxl-5">
+               <div class="dashboard-graph">
+                  <div class="dashboard-graph__header">
+                     <h6>Total Earning Overview </h6>
+                     <div class="dropdown">
+                        <button class=" dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                           Weekly
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                           <li><a class="dropdown-item" href="#">Weekly</a></li>
+                           <li><a class="dropdown-item" href="#">Monthly</a></li>
+                           <li><a class="dropdown-item" href="#">Yearly</a></li>
+                        </ul>
+                     </div>
+                  </div>
+
+                  <div id="dashboard-graph__chart-2"></div>
+               </div>
+            </div>
+         </div>
+         <div class="row gy-4">
+            <div class="col-12">
+               <div class="dashboard-table">
+                  <div class="common-topbar">
+                     <h6 class="dashboard__title">Active Investments Project</h6>
+                  </div>
+                  <div class="dashboard-table__main">
+                     <table class="table table--responsive--md">
+                        <thead>
+                           <tr>
+                              <th>Order ID</th>
+                              <th>Service Name</th>
+                              <th>Schedule</th>
+                              <th>Status</th>
+                              <th>Price</th>
+                              <th>Details</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr>
+                              <td>#OD12345678</td>
+                              <td>Deep Cleaning</td>
+                              <td>
+                                 <div>
+                                    <span class="d-block">12:20PM</span>
+                                    <span class="d-block">Jul 1, 2025</span>
+                                 </div>
+                              </td>
+                              <td data-label="Status">
+                                 <span class="badge badge--success">Completed</span>
+                              </td>
+                              <td>$89.00</td>
+                              <td><a href="#" class="btn btn-outline--base btn--sm">Details</a></td>
+                           </tr>
+                           <tr>
+                              <td>#OD12345679</td>
+                              <td>Window Washing</td>
+                              <td>
+                                 <div>
+                                    <span class="d-block">09:45AM</span>
+                                    <span class="d-block">Jul 2, 2025</span>
+                                 </div>
+                              </td>
+                              <td data-label="Status">
+                                 <span class="badge badge--danger">Cancelled</span>
+                              </td>
+                              <td>$45.00</td>
+                              <td><a href="#" class="btn btn-outline--base btn--sm">Details</a></td>
+                           </tr>
+                           <tr>
+                              <td>#OD12345680</td>
+                              <td>Carpet Shampooing</td>
+                              <td>
+                                 <div>
+                                    <span class="d-block">03:30PM</span>
+                                    <span class="d-block">Jul 2, 2025</span>
+                                 </div>
+                              </td>
+                              <td data-label="Status">
+                                 <span class="badge badge--info">In Progress</span>
+                              </td>
+                              <td>$120.00</td>
+                              <td><a href="#" class="btn btn-outline--base btn--sm">Details</a></td>
+                           </tr>
+                           <tr>
+                              <td>#OD12345681</td>
+                              <td>Office Sanitizing</td>
+                              <td>
+                                 <div>
+                                    <span class="d-block">11:00AM</span>
+                                    <span class="d-block">Jul 3, 2025</span>
+                                 </div>
+                              </td>
+                              <td data-label="Status">
+                                 <span class="badge badge--success">Completed</span>
+                              </td>
+                              <td>$150.00</td>
+                              <td><a href="#" class="btn btn-outline--base btn--sm">Details</a></td>
+                           </tr>
+                           <tr>
+                              <td>#OD12345682</td>
+                              <td>Garden Cleaning</td>
+                              <td>
+                                 <div>
+                                    <span class="d-block">08:00AM</span>
+                                    <span class="d-block">Jul 4, 2025</span>
+                                 </div>
+                              </td>
+                              <td data-label="Status">
+                                 <span class="badge badge--danger">Cancelled</span>
+                              </td>
+                              <td>$75.00</td>
+                              <td><a href="#" class="btn btn-outline--base btn--sm">Details</a></td>
+                           </tr>
+
+                           <tr>
+                              <td>#OD12345683</td>
+                              <td>Post-Renovation Cleaning</td>
+                              <td>
+                                 <div>
+                                    <span class="d-block">06:15PM</span>
+                                    <span class="d-block">Jul 5, 2025</span>
+                                 </div>
+                              </td>
+                              <td data-label="Status">
+                                 <span class="badge badge--info">In Progress</span>
+                              </td>
+                              <td>$210.00</td>
+                              <td><a href="#" class="btn btn-outline--base btn--sm">Details</a></td>
+                           </tr>
+
+                        </tbody>
+                     </table>
+                  </div>
+
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</main>
+@@include('../layout/_template-bottom.html')

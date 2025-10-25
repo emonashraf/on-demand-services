@@ -1,0 +1,119 @@
+/* ======================  Contact Section Start  ======================*/
+.contact__map {
+    iframe {
+        width: 100%;
+        height: 450px;
+        border-radius: 12px;
+    }
+}
+
+.contact {
+    &__item {
+        border: 1px solid hsl(var(--base-two)/ 0.08);
+        background-color: hsl(var(--base-two)/0.04);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 30px;
+        border-radius: 12px;
+        gap: 12px;
+
+        @include md-screen {
+            padding: rem(24px);
+        }
+
+        @include sm-screen {
+            padding: rem(18px);
+        }
+
+        @include msm-screen {
+            padding: rem(16px);
+        }
+
+        &:hover {
+
+            .icon {
+                background-color: hsl(var(--base-two));
+
+                i {
+                    color: hsl(var(--white));
+                }
+            }
+        }
+
+    }
+
+    &__icon {
+
+        width: 50px;
+        height: 50px;
+        background: hsl(var(--base));
+        border-radius: 8px;
+        display: grid;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        transition: 0.3s;
+
+        i {
+            color: hsl(var(--base-two));
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            transition: all .4s;
+            font-size: rem(28px);
+            transition: 0.3s;
+        }
+
+    }
+
+    &__info {
+        p {
+            a {
+                color: hsl(var(--black)/.6);
+                font-weight: 500;
+
+                &:hover {
+                    color: hsl(var(--base));
+                }
+            }
+        }
+    }
+    &__title{
+        margin-bottom: rem(24px);
+        text-align: center;
+    }
+
+    &__form {
+        border: 1px solid hsl(var(--base-two)/ 0.08);
+        background-color: hsl(var(--base-two)/0.04);
+        height: 100%;
+        padding: 30px;
+        border-radius: 12px;
+
+
+        @include md-screen {
+            padding: rem(24px);
+        }
+
+        @include sm-screen {
+            padding: rem(18px);
+        }
+
+        @include msm-screen {
+            padding: rem(16px);
+        }
+
+        .form-control {
+            background-color: hsl(var(--white));
+        }
+
+        .btn {
+            padding: rem(14px) rem(28px);
+        }
+    }
+}
+/* ======================  Contact Section End  ======================*/

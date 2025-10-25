@@ -1,0 +1,313 @@
+$flaticon_on_deman_services-font: "flaticon_on_deman_services";
+
+@font-face {
+    font-family: $flaticon_on_deman_services-font;
+    src: url("./flaticon_on_deman_services.woff2?f040be1dce93ac91dc7362f2aec460b6") format("woff2"),
+url("./flaticon_on_deman_services.woff?f040be1dce93ac91dc7362f2aec460b6") format("woff"),
+url("./flaticon_on_deman_services.eot?f040be1dce93ac91dc7362f2aec460b6#iefix") format("embedded-opentype"),
+url("./flaticon_on_deman_services.ttf?f040be1dce93ac91dc7362f2aec460b6") format("truetype"),
+url("./flaticon_on_deman_services.svg?f040be1dce93ac91dc7362f2aec460b6#flaticon_on_deman_services") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon_on_deman_services !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$flaticon_on_deman_services-map: (
+    "right-arrow": "\f101",
+    "up-right-arrow": "\f102",
+    "global": "\f103",
+    "search-interface-symbol": "\f104",
+    "like": "\f105",
+    "management-service": "\f106",
+    "star": "\f107",
+    "renovation": "\f108",
+    "down-arrow": "\f109",
+    "account": "\f10a",
+    "clean": "\f10b",
+    "logistic": "\f10c",
+    "repair": "\f10d",
+    "car-repair": "\f10e",
+    "sitting": "\f10f",
+    "skin-care": "\f110",
+    "customer-support": "\f111",
+    "check": "\f112",
+    "right-arrow-1": "\f113",
+    "right-arrow-2": "\f114",
+    "service": "\f115",
+    "shape-design": "\f116",
+    "left": "\f117",
+    "quotation": "\f118",
+    "next": "\f119",
+    "home": "\f11a",
+    "reply": "\f11b",
+    "cross": "\f11c",
+    "add": "\f11d",
+    "minus": "\f11e",
+    "check-1": "\f11f",
+    "hide": "\f120",
+    "appointment": "\f121",
+    "user": "\f122",
+    "home-address": "\f123",
+    "calendar": "\f124",
+    "credit-card": "\f125",
+    "credit-card-1": "\f126",
+    "notification": "\f127",
+    "menu": "\f128",
+    "dashboard": "\f129",
+    "purchase-order": "\f12a",
+    "reciept": "\f12b",
+    "transaction": "\f12c",
+    "setting": "\f12d",
+    "transfer": "\f12e",
+    "padlock": "\f12f",
+    "customer-service": "\f130",
+    "technical-support": "\f131",
+    "customer-service-1": "\f132",
+    "online-support": "\f133",
+    "headphones": "\f134",
+    "power": "\f135",
+    "save-money": "\f136",
+    "pending": "\f137",
+    "delivery": "\f138",
+    "cancel": "\f139",
+    "package": "\f13a",
+    "camera": "\f13b",
+    "play-button": "\f13c",
+    "checkout": "\f13d",
+    "salary": "\f13e",
+    "withdrawal": "\f13f",
+    "time": "\f140",
+    "overview": "\f141",
+    "profit": "\f142",
+    "bank": "\f143",
+    "file": "\f144",
+    "help": "\f145",
+    "cash-withdrawal": "\f146",
+    "2fa": "\f147",
+    "transaction-history": "\f148",
+);
+
+.flaticon-right-arrow:before {
+    content: map-get($flaticon_on_deman_services-map, "right-arrow");
+}
+.flaticon-up-right-arrow:before {
+    content: map-get($flaticon_on_deman_services-map, "up-right-arrow");
+}
+.flaticon-global:before {
+    content: map-get($flaticon_on_deman_services-map, "global");
+}
+.flaticon-search-interface-symbol:before {
+    content: map-get($flaticon_on_deman_services-map, "search-interface-symbol");
+}
+.flaticon-like:before {
+    content: map-get($flaticon_on_deman_services-map, "like");
+}
+.flaticon-management-service:before {
+    content: map-get($flaticon_on_deman_services-map, "management-service");
+}
+.flaticon-star:before {
+    content: map-get($flaticon_on_deman_services-map, "star");
+}
+.flaticon-renovation:before {
+    content: map-get($flaticon_on_deman_services-map, "renovation");
+}
+.flaticon-down-arrow:before {
+    content: map-get($flaticon_on_deman_services-map, "down-arrow");
+}
+.flaticon-account:before {
+    content: map-get($flaticon_on_deman_services-map, "account");
+}
+.flaticon-clean:before {
+    content: map-get($flaticon_on_deman_services-map, "clean");
+}
+.flaticon-logistic:before {
+    content: map-get($flaticon_on_deman_services-map, "logistic");
+}
+.flaticon-repair:before {
+    content: map-get($flaticon_on_deman_services-map, "repair");
+}
+.flaticon-car-repair:before {
+    content: map-get($flaticon_on_deman_services-map, "car-repair");
+}
+.flaticon-sitting:before {
+    content: map-get($flaticon_on_deman_services-map, "sitting");
+}
+.flaticon-skin-care:before {
+    content: map-get($flaticon_on_deman_services-map, "skin-care");
+}
+.flaticon-customer-support:before {
+    content: map-get($flaticon_on_deman_services-map, "customer-support");
+}
+.flaticon-check:before {
+    content: map-get($flaticon_on_deman_services-map, "check");
+}
+.flaticon-right-arrow-1:before {
+    content: map-get($flaticon_on_deman_services-map, "right-arrow-1");
+}
+.flaticon-right-arrow-2:before {
+    content: map-get($flaticon_on_deman_services-map, "right-arrow-2");
+}
+.flaticon-service:before {
+    content: map-get($flaticon_on_deman_services-map, "service");
+}
+.flaticon-shape-design:before {
+    content: map-get($flaticon_on_deman_services-map, "shape-design");
+}
+.flaticon-left:before {
+    content: map-get($flaticon_on_deman_services-map, "left");
+}
+.flaticon-quotation:before {
+    content: map-get($flaticon_on_deman_services-map, "quotation");
+}
+.flaticon-next:before {
+    content: map-get($flaticon_on_deman_services-map, "next");
+}
+.flaticon-home:before {
+    content: map-get($flaticon_on_deman_services-map, "home");
+}
+.flaticon-reply:before {
+    content: map-get($flaticon_on_deman_services-map, "reply");
+}
+.flaticon-cross:before {
+    content: map-get($flaticon_on_deman_services-map, "cross");
+}
+.flaticon-add:before {
+    content: map-get($flaticon_on_deman_services-map, "add");
+}
+.flaticon-minus:before {
+    content: map-get($flaticon_on_deman_services-map, "minus");
+}
+.flaticon-check-1:before {
+    content: map-get($flaticon_on_deman_services-map, "check-1");
+}
+.flaticon-hide:before {
+    content: map-get($flaticon_on_deman_services-map, "hide");
+}
+.flaticon-appointment:before {
+    content: map-get($flaticon_on_deman_services-map, "appointment");
+}
+.flaticon-user:before {
+    content: map-get($flaticon_on_deman_services-map, "user");
+}
+.flaticon-home-address:before {
+    content: map-get($flaticon_on_deman_services-map, "home-address");
+}
+.flaticon-calendar:before {
+    content: map-get($flaticon_on_deman_services-map, "calendar");
+}
+.flaticon-credit-card:before {
+    content: map-get($flaticon_on_deman_services-map, "credit-card");
+}
+.flaticon-credit-card-1:before {
+    content: map-get($flaticon_on_deman_services-map, "credit-card-1");
+}
+.flaticon-notification:before {
+    content: map-get($flaticon_on_deman_services-map, "notification");
+}
+.flaticon-menu:before {
+    content: map-get($flaticon_on_deman_services-map, "menu");
+}
+.flaticon-dashboard:before {
+    content: map-get($flaticon_on_deman_services-map, "dashboard");
+}
+.flaticon-purchase-order:before {
+    content: map-get($flaticon_on_deman_services-map, "purchase-order");
+}
+.flaticon-reciept:before {
+    content: map-get($flaticon_on_deman_services-map, "reciept");
+}
+.flaticon-transaction:before {
+    content: map-get($flaticon_on_deman_services-map, "transaction");
+}
+.flaticon-setting:before {
+    content: map-get($flaticon_on_deman_services-map, "setting");
+}
+.flaticon-transfer:before {
+    content: map-get($flaticon_on_deman_services-map, "transfer");
+}
+.flaticon-padlock:before {
+    content: map-get($flaticon_on_deman_services-map, "padlock");
+}
+.flaticon-customer-service:before {
+    content: map-get($flaticon_on_deman_services-map, "customer-service");
+}
+.flaticon-technical-support:before {
+    content: map-get($flaticon_on_deman_services-map, "technical-support");
+}
+.flaticon-customer-service-1:before {
+    content: map-get($flaticon_on_deman_services-map, "customer-service-1");
+}
+.flaticon-online-support:before {
+    content: map-get($flaticon_on_deman_services-map, "online-support");
+}
+.flaticon-headphones:before {
+    content: map-get($flaticon_on_deman_services-map, "headphones");
+}
+.flaticon-power:before {
+    content: map-get($flaticon_on_deman_services-map, "power");
+}
+.flaticon-save-money:before {
+    content: map-get($flaticon_on_deman_services-map, "save-money");
+}
+.flaticon-pending:before {
+    content: map-get($flaticon_on_deman_services-map, "pending");
+}
+.flaticon-delivery:before {
+    content: map-get($flaticon_on_deman_services-map, "delivery");
+}
+.flaticon-cancel:before {
+    content: map-get($flaticon_on_deman_services-map, "cancel");
+}
+.flaticon-package:before {
+    content: map-get($flaticon_on_deman_services-map, "package");
+}
+.flaticon-camera:before {
+    content: map-get($flaticon_on_deman_services-map, "camera");
+}
+.flaticon-play-button:before {
+    content: map-get($flaticon_on_deman_services-map, "play-button");
+}
+.flaticon-checkout:before {
+    content: map-get($flaticon_on_deman_services-map, "checkout");
+}
+.flaticon-salary:before {
+    content: map-get($flaticon_on_deman_services-map, "salary");
+}
+.flaticon-withdrawal:before {
+    content: map-get($flaticon_on_deman_services-map, "withdrawal");
+}
+.flaticon-time:before {
+    content: map-get($flaticon_on_deman_services-map, "time");
+}
+.flaticon-overview:before {
+    content: map-get($flaticon_on_deman_services-map, "overview");
+}
+.flaticon-profit:before {
+    content: map-get($flaticon_on_deman_services-map, "profit");
+}
+.flaticon-bank:before {
+    content: map-get($flaticon_on_deman_services-map, "bank");
+}
+.flaticon-file:before {
+    content: map-get($flaticon_on_deman_services-map, "file");
+}
+.flaticon-help:before {
+    content: map-get($flaticon_on_deman_services-map, "help");
+}
+.flaticon-cash-withdrawal:before {
+    content: map-get($flaticon_on_deman_services-map, "cash-withdrawal");
+}
+.flaticon-2fa:before {
+    content: map-get($flaticon_on_deman_services-map, "2fa");
+}
+.flaticon-transaction-history:before {
+    content: map-get($flaticon_on_deman_services-map, "transaction-history");
+}

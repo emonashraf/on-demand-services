@@ -1,0 +1,76 @@
+/* ======================  Find-work Start  ======================*/
+.find-work {
+    .input-group{
+        background-color: hsl(var(--white));
+    }
+    &__inner {
+        background-color: hsl(var(--white));
+        border: 1.5px solid hsl(var(--base-two)/ 0.08);
+        padding: rem(20px);
+        border-radius: rem(12px);
+        background-color: hsl(var(--base-two)/0.04);
+    }
+
+    &__card {
+        padding: rem(20px);
+        border-radius: rem(12px);
+        border: 1.5px solid hsl(var(--base-two)/ 0.08);
+        background-color: hsl(var(--white));
+    }
+
+    &__title {
+        font-size: rem(18px);
+    }
+
+    &__top {
+        display: flex;
+        flex-wrap: wrap;
+        gap: rem(10px);
+        justify-content: space-between;
+        border-bottom: 1.5px solid hsl(var(--base-two)/ 0.08);
+        padding-bottom: rem(20px);
+        margin-bottom: rem(20px);
+
+    }
+
+    &__heading {
+        max-width: 65%;
+
+        @include lg-screen {
+            max-width: 100%;
+        }
+
+    }
+
+    &__price {
+        color: hsl(var(--base-d-200));
+        font-size: rem(22px);
+
+        span {
+            display: block;
+            color: hsl(var(--base-two));
+            font-weight: 500;
+            text-align: right;
+
+            @include lg-screen {
+                display: inline-block;
+            }
+        }
+    }
+
+    &__list {
+        display: grid;
+        gap: rem(12px);
+
+        span {
+            color: hsl(var(--base-two));
+            font-weight: 500;
+        }
+    }
+
+    .btn {
+        margin-top: 20px;
+    }
+}
+
+/* ======================  Find-work End  ======================*/

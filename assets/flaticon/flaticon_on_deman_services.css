@@ -1,0 +1,248 @@
+/*!
+*    ______ _       _   _
+*    |  ____| |     | | (_)
+*    | |__  | | __ _| |_ _  ___ ___  _ __
+*    |  __| | |/ _` | __| |/ __/ _ \| '_ \
+*    | |    | | (_| | |_| | (_| (_) | | | |
+*    |_|    |_|\__,_|\__|_|\___\___/|_| |_|
+*
+*         https://www.flaticon.com
+*/
+
+@font-face {
+    font-family: "flaticon_on_deman_services";
+    src: url("./flaticon_on_deman_services.woff2?f040be1dce93ac91dc7362f2aec460b6") format("woff2"),
+url("./flaticon_on_deman_services.woff?f040be1dce93ac91dc7362f2aec460b6") format("woff"),
+url("./flaticon_on_deman_services.eot?f040be1dce93ac91dc7362f2aec460b6#iefix") format("embedded-opentype"),
+url("./flaticon_on_deman_services.ttf?f040be1dce93ac91dc7362f2aec460b6") format("truetype"),
+url("./flaticon_on_deman_services.svg?f040be1dce93ac91dc7362f2aec460b6#flaticon_on_deman_services") format("svg")
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon_on_deman_services !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-right-arrow:before {
+    content: "\f101";
+}
+.flaticon-up-right-arrow:before {
+    content: "\f102";
+}
+.flaticon-global:before {
+    content: "\f103";
+}
+.flaticon-search-interface-symbol:before {
+    content: "\f104";
+}
+.flaticon-like:before {
+    content: "\f105";
+}
+.flaticon-management-service:before {
+    content: "\f106";
+}
+.flaticon-star:before {
+    content: "\f107";
+}
+.flaticon-renovation:before {
+    content: "\f108";
+}
+.flaticon-down-arrow:before {
+    content: "\f109";
+}
+.flaticon-account:before {
+    content: "\f10a";
+}
+.flaticon-clean:before {
+    content: "\f10b";
+}
+.flaticon-logistic:before {
+    content: "\f10c";
+}
+.flaticon-repair:before {
+    content: "\f10d";
+}
+.flaticon-car-repair:before {
+    content: "\f10e";
+}
+.flaticon-sitting:before {
+    content: "\f10f";
+}
+.flaticon-skin-care:before {
+    content: "\f110";
+}
+.flaticon-customer-support:before {
+    content: "\f111";
+}
+.flaticon-check:before {
+    content: "\f112";
+}
+.flaticon-right-arrow-1:before {
+    content: "\f113";
+}
+.flaticon-right-arrow-2:before {
+    content: "\f114";
+}
+.flaticon-service:before {
+    content: "\f115";
+}
+.flaticon-shape-design:before {
+    content: "\f116";
+}
+.flaticon-left:before {
+    content: "\f117";
+}
+.flaticon-quotation:before {
+    content: "\f118";
+}
+.flaticon-next:before {
+    content: "\f119";
+}
+.flaticon-home:before {
+    content: "\f11a";
+}
+.flaticon-reply:before {
+    content: "\f11b";
+}
+.flaticon-cross:before {
+    content: "\f11c";
+}
+.flaticon-add:before {
+    content: "\f11d";
+}
+.flaticon-minus:before {
+    content: "\f11e";
+}
+.flaticon-check-1:before {
+    content: "\f11f";
+}
+.flaticon-hide:before {
+    content: "\f120";
+}
+.flaticon-appointment:before {
+    content: "\f121";
+}
+.flaticon-user:before {
+    content: "\f122";
+}
+.flaticon-home-address:before {
+    content: "\f123";
+}
+.flaticon-calendar:before {
+    content: "\f124";
+}
+.flaticon-credit-card:before {
+    content: "\f125";
+}
+.flaticon-credit-card-1:before {
+    content: "\f126";
+}
+.flaticon-notification:before {
+    content: "\f127";
+}
+.flaticon-menu:before {
+    content: "\f128";
+}
+.flaticon-dashboard:before {
+    content: "\f129";
+}
+.flaticon-purchase-order:before {
+    content: "\f12a";
+}
+.flaticon-reciept:before {
+    content: "\f12b";
+}
+.flaticon-transaction:before {
+    content: "\f12c";
+}
+.flaticon-setting:before {
+    content: "\f12d";
+}
+.flaticon-transfer:before {
+    content: "\f12e";
+}
+.flaticon-padlock:before {
+    content: "\f12f";
+}
+.flaticon-customer-service:before {
+    content: "\f130";
+}
+.flaticon-technical-support:before {
+    content: "\f131";
+}
+.flaticon-customer-service-1:before {
+    content: "\f132";
+}
+.flaticon-online-support:before {
+    content: "\f133";
+}
+.flaticon-headphones:before {
+    content: "\f134";
+}
+.flaticon-power:before {
+    content: "\f135";
+}
+.flaticon-save-money:before {
+    content: "\f136";
+}
+.flaticon-pending:before {
+    content: "\f137";
+}
+.flaticon-delivery:before {
+    content: "\f138";
+}
+.flaticon-cancel:before {
+    content: "\f139";
+}
+.flaticon-package:before {
+    content: "\f13a";
+}
+.flaticon-camera:before {
+    content: "\f13b";
+}
+.flaticon-play-button:before {
+    content: "\f13c";
+}
+.flaticon-checkout:before {
+    content: "\f13d";
+}
+.flaticon-salary:before {
+    content: "\f13e";
+}
+.flaticon-withdrawal:before {
+    content: "\f13f";
+}
+.flaticon-time:before {
+    content: "\f140";
+}
+.flaticon-overview:before {
+    content: "\f141";
+}
+.flaticon-profit:before {
+    content: "\f142";
+}
+.flaticon-bank:before {
+    content: "\f143";
+}
+.flaticon-file:before {
+    content: "\f144";
+}
+.flaticon-help:before {
+    content: "\f145";
+}
+.flaticon-cash-withdrawal:before {
+    content: "\f146";
+}
+.flaticon-2fa:before {
+    content: "\f147";
+}
+.flaticon-transaction-history:before {
+    content: "\f148";
+}
+

@@ -1,0 +1,45 @@
+/* ======================  Blog Start  ======================*/
+.blog {
+    position: relative;
+
+    &__item {
+        position: relative;
+    }
+
+    &__thumb {
+        position: relative;
+        width: 100%;
+        img {
+            width: 100%;
+            background-color: hsl(var(--white));
+            mask-image: var(--mask-img-5);
+            mask-size: 100% 100%;
+            mask-repeat: no-repeat;
+            mask-position: center;
+            z-index: -1;
+        }
+
+        .badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+        }
+    }
+
+    &__body {
+        margin-top: rem(20px);
+    }
+
+    &__title {
+        margin-bottom: rem(12px);
+    }
+
+    .custom-btn {
+        margin-top: rem(20px);
+        @include sm-screen{
+            margin-top: rem(10px);
+        }
+    }
+}
+
+/* ======================  Blog End  ======================*/

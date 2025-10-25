@@ -1,0 +1,133 @@
+/* ======================  Checkout Start  ======================*/
+.checkout {
+    &__inner {
+        display: grid;
+        gap: rem(24px);
+    }
+
+    &__card {
+        border: 1px solid hsl(var(--base-two)/ 0.08);
+        background-color: hsl(var(--base-two)/0.04);
+        border-radius: rem(12px);
+        padding: rem(28px);
+    }
+
+    &__top {
+        display: flex;
+        gap: rem(16px);
+        align-items: center;
+        margin-bottom: rem(28px);
+    }
+
+    &__icon {
+        display: grid;
+        place-items: center;
+        background-color: hsl(var(--base));
+        width: rem(50px);
+        height: rem(50px);
+        border-radius: 6px;
+        color: hsl(var(--base-two));
+        font-size: rem(28px);
+    }
+
+    &__form {
+        &.row {
+            --bs-gutter-x: 20px;
+            --bs-gutter-y: 20px;
+        }
+    }
+
+    .form-control {
+        background-color: hsl(var(--white));
+    }
+
+    .order-summery {
+        background-color: hsl(var(--section-bg-two));
+        border: 1px solid hsl(var(--base-two)/ 0.08);
+        border-radius: rem(12px);
+        padding: rem(28px);
+
+        &__item {
+            display: grid;
+            gap: rem(8px);
+
+            &:not(:last-child) {
+                border-bottom: 1.5px solid hsl(var(--base-two)/ 0.08);
+                padding-bottom: rem(18px);
+                margin-bottom: rem(18px);
+
+            }
+        }
+
+        &__title {
+            margin-bottom: rem(24px);
+        }
+
+        &__text {
+            font-size: rem(18px);
+            font-weight: 500;
+            color: hsl(var(--body-color-2));
+            margin-bottom: rem(5px);
+        }
+
+        &__paid-amount {
+            .order-summery__text {
+                font-weight: 600;
+            }
+
+            .order-summery__price {
+                font-weight: 700;
+            }
+        }
+
+        &__form {
+            margin-top: rem(28px);
+        }
+
+        &__inner {
+            display: flex;
+            gap: rem(12px)
+        }
+
+        &__payment-type {
+            .order-summery__payment-title {
+                margin-bottom: rem(22px);
+            }
+
+            .form-check-label {
+                background-color: hsl(var(--white));
+                border: 1.5px solid hsl(var(--base-two)/ 0.08);
+                padding: rem(16px) rem(20px);
+                border-radius: rem(12px);
+                width: 100%;
+
+            }
+        }
+        &__payment-icon {
+            flex: 0 0 rem(28px);
+            height: rem(28px);
+            border-radius: 4px;
+            display: grid;
+            place-items: center;
+            background-color: hsl(var(--base));
+            padding: rem(5px);
+        }
+
+        .form-radio {
+            flex: 1 1 200px;
+        }
+
+        &__payment-methode {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            gap: rem(20px);
+            .form-radio{
+                flex: 1 1 auto;
+            }
+        }
+
+    }
+}
+
+/* ======================  Checkout End  ======================*/

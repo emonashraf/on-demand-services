@@ -1,0 +1,172 @@
+/* ================================= Button Css Start =========================== */
+.btn-check:checked+.btn,
+.btn.active,
+.btn.show,
+.btn:first-child:active,
+:not(.btn-check)+.btn:active {
+  color: none;
+  background-color: none;
+  border-color: none;
+}
+
+.pill {
+  border-radius: 40px !important;
+}
+
+.btn {
+  color: hsl(var(--white)) !important;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 16px 28px;
+  border-radius: 8px;
+  position: relative;
+  z-index: 1;
+  border: 1px solid transparent;
+  font-family: var(--body-font);
+  display: inline-block !important;
+  transition: 0.3s;
+
+  @include sm-screen {
+    padding: 14px 25px;
+    font-size: 14px;
+  }
+
+  @include msm-screen {
+    padding: 12px 20px;
+  }
+
+  i {
+    &::before {
+      transition: 0.3s;
+    }
+
+  }
+
+  &:hover,
+  &:focus,
+  &:focus-visible {
+    box-shadow: none !important;
+
+    i {
+      &::before {
+        transform: rotate(45deg);
+      }
+    }
+  }
+
+  &:active {
+    top: 1px;
+  }
+
+  &.btn--base,
+  &.btn-outline--base {
+    color: hsl(var(--base-two)) !important;
+
+
+    &:hover {
+      color: hsl(var(--base-two-d-200)) !important;
+    }
+  }
+
+  &.btn-outline--base {
+    border-color: hsl(var(--base-d-200)) !important;
+
+    &:hover {
+      border-color: hsl(var(--base)) !important;
+    }
+  }
+
+  &--lg {
+    padding: 20px 35px;
+
+    @include md-screen {
+      padding: 18px 30px;
+    }
+
+    @include sm-screen {
+      padding: 16px 25px;
+    }
+  }
+
+  &--sm {
+    padding: 10px 18px;
+    font-weight: 600;
+    font-size: rem(14px);
+
+    @include sm-screen {
+      padding: 8px 12px;
+    }
+  }
+
+  &--icon {
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    font-size: 15px;
+    padding: 0;
+  }
+
+  // ============= Gradient Button End =======================
+
+  // ============= Different Color Button Start ==================
+  @include btn-style(--base);
+  @include btn-style(--base-two);
+  @include btn-style(--primary);
+  @include btn-style(--secondary);
+  @include btn-style(--danger);
+  @include btn-style(--success);
+  @include btn-style(--warning);
+  @include btn-style(--info);
+}
+
+.custom-btn {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: rem(16px);
+  color: hsl(var(--base-two));
+  transition: 0.3s;
+
+  &:hover {
+    color: hsl(var(--base-d-200));
+
+    i {
+      &::before {
+        transform: rotate(45deg);
+        color: hsl(var(--base-d-200));
+      }
+
+    }
+  }
+
+  i {
+    &::before {
+      color: hsl(var(--base-two));
+      transition: 0.3s;
+    }
+  }
+}
+
+.unstyle-btn {
+  color: hsl(var(--base-d-200));
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 1.5px;
+    width: 0;
+    background-color: hsl(var(--base-d-200));
+    transition: 0.3s;
+  }
+
+  &:hover {
+    &::before {
+      width: 100%;
+    }
+  }
+}
+
+
+/* ================================= Button Css End =========================== */

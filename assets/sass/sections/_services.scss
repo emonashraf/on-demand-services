@@ -1,0 +1,112 @@
+/* ======================  Services Start  ======================*/
+.services {
+  position: relative;
+  z-index: 1;
+
+  &__item {
+    height: 100%;
+    background-color: hsl(var(--base-two));
+    padding: 20px;
+    mask-image: var(--mask-img-2);
+    mask-size: 100% 100%;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    transition: 0.3s;
+    max-width: rem(450px);
+    margin: auto;
+
+    &:hover {
+      background-color: hsl(var(--base-l-500));
+
+      .services__title {
+        color: hsl(var(--base-two));
+      }
+
+      .services__text {
+        color: hsl(var(--base-two));
+      }
+
+      .custom-btn {
+        color: hsl(var(--base-two)) !important;
+
+        i {
+          &::before {
+            color: hsl(var(--base-two));
+          }
+        }
+      }
+
+      .badge {
+        background-color: hsl(var(--base-two)) !important;
+        color: hsl(var(--base));
+      }
+    }
+  }
+
+  &__thumb {
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      background-color: hsl(var(--white));
+      mask-image: var(--mask-img-4);
+      mask-size: 100% 100%;
+      mask-repeat: no-repeat;
+      mask-position: center;
+      z-index: -1;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 5px;
+      mask-image: var(--mask-img-4);
+      mask-size: 100% 100%;
+      mask-repeat: no-repeat;
+      mask-position: center;
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 1;
+      font-size: rem(16px);
+      transition: 0.3s;
+    }
+  }
+
+  &__body {
+    padding-top: rem(20px);
+  }
+
+  &__title {
+    color: hsl(var(--white));
+    margin-bottom: rem(8px);
+    a {
+      transition: 0.3s;
+    }
+  }
+
+  &__text {
+    color: hsl(var(--white) / 0.8);
+    margin-bottom: rem(16px);
+    transition: 0.3s;
+  }
+
+  .custom-btn {
+    color: hsl(var(--white)) !important;
+    transition: 0.3s;
+
+    i {
+      &::before {
+        color: hsl(var(--white));
+      }
+    }
+  }
+}
+
+/* ======================  Services End  ======================*/
